@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#333"/></marker></defs>
+<style>.b{fill:#fff;stroke:#333;stroke-width:1.5;rx:6}.t{fill:#111}.s{fill:#555;font-size:11px}.l{stroke:#333;stroke-width:1.5;fill:none;marker-end:url(#a)}.g{fill:#f1f5f9}.h{fill:#e8f1fb}</style>
+<rect x="10" y="10" width="420" height="380" class="b g" stroke-dasharray="5"/><text x="22" y="30" class="t" font-weight="bold">Training and tracking (Kaggle / university GPU)</text>
+<rect x="30" y="50" width="150" height="50" class="b"/><text x="40" y="72" class="t">CASIE + TextEE</text><text x="40" y="90" class="s">pinned git commits</text>
+<rect x="250" y="50" width="160" height="50" class="b h"/><text x="260" y="72" class="t">DVC pipeline</text><text x="260" y="90" class="s">fetch → prepare → train</text>
+<rect x="30" y="170" width="150" height="50" class="b"/><text x="40" y="192" class="t">DVC remote</text><text x="40" y="210" class="s">data + model files (A: drive)</text>
+<rect x="250" y="170" width="160" height="50" class="b h"/><text x="260" y="192" class="t">MLflow tracking</text><text x="260" y="210" class="s">params, metrics, artifacts</text>
+<rect x="250" y="290" width="160" height="60" class="b h"/><text x="260" y="312" class="t">Model registry</text><text x="260" y="330" class="s">casie-event-detector (E2)</text>
+<path d="M180,75 L250,75" class="l"/><path d="M330,100 L330,170" class="l"/><path d="M250,195 L180,195" class="l"/><path d="M330,220 L330,290" class="l"/>
+<rect x="450" y="10" width="400" height="380" class="b g" stroke-dasharray="5"/><text x="462" y="30" class="t" font-weight="bold">Delivery and serving</text>
+<rect x="470" y="50" width="150" height="50" class="b"/><text x="480" y="72" class="t">GitHub repo</text><text x="480" y="90" class="s">code, dvc.yaml, workflows</text>
+<rect x="670" y="50" width="160" height="50" class="b h"/><text x="680" y="72" class="t">GitHub Actions</text><text x="680" y="90" class="s">CI: test + docker build</text>
+<rect x="670" y="170" width="160" height="50" class="b h"/><text x="680" y="192" class="t">GHCR image</text><text x="680" y="210" class="s">CD on tag v*</text>
+<rect x="470" y="290" width="360" height="80" class="b h"/><text x="480" y="312" class="t" font-weight="bold">Docker Compose host (laptop or cloud VM)</text>
+<text x="480" y="334" class="t">api: FastAPI /predict, /health  :8000</text><text x="480" y="352" class="t">mlflow: tracking UI  :5000</text>
+<rect x="470" y="170" width="150" height="50" class="b"/><text x="480" y="192" class="t">Client</text><text x="480" y="210" class="s">POST article text</text>
+<path d="M620,75 L670,75" class="l"/><path d="M750,100 L750,170" class="l"/><path d="M750,220 L750,290" class="l"/>
+<path d="M545,220 L545,290" class="l"/><path d="M410,320 L470,320" class="l"/>
+</svg>

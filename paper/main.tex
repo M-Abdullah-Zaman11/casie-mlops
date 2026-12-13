@@ -1,0 +1,388 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\newcommand{\fillin}[1]{\textcolor{red}{[#1]}}
+
+\begin{document}
+
+\title{Cybersecurity News Event Detection and Classification Using Fine-Tuned Language Models}
+
+\author{\IEEEauthorblockN{\fillin{Author Name 1}, \fillin{Author Name 2}, \fillin{Author Name 3}}
+\IEEEauthorblockA{\fillin{Department}, \fillin{University}\\
+\fillin{City, Country}\\
+\fillin{email addresses}}}
+
+\maketitle
+
+\begin{abstract}
+We build and evaluate a system that detects cybersecurity events in English news articles: it finds each event trigger (the word or phrase that expresses an event) as an exact character span and classifies it into one of five types (data breach, phishing, ransom, vulnerability discovery, vulnerability patch). Using the CASIE corpus, we first audit the annotations, repair systematic offset errors, verify that the resulting gold standard is identical to the TextEE benchmark, and remove two training documents that duplicate or nearly duplicate other documents. We then compare a trigger-lexicon baseline, two fine-tuned encoders (DistilBERT and RoBERTa-base) and a small generative language model (Qwen2.5-1.5B-Instruct) before and after LoRA fine-tuning, all scored with the same exact-match metric. RoBERTa-base performs best (test F1 0.659, 95\% CI 0.631--0.685). LoRA fine-tuning raises the small language model from 0.025 (zero-shot) and 0.016 (3-shot) to 0.240, a large and statistically clear gain, but the fine-tuned model remains below the lexicon baseline (0.484). Error analysis shows that encoder errors concern span boundaries and whether a mention counts as an event, rarely the event type, and that about 70\% of sampled encoder false positives appear to be events missing from the gold annotation. The generative model's main failure is unusable output: 40\% of its predicted triggers could not be located in the input, mostly because of repetition loops.
+\end{abstract}
+
+\begin{IEEEkeywords}
+event detection, cybersecurity, information extraction, CASIE, token classification, LoRA, small language models
+\end{IEEEkeywords}
+
+%=====================================================================
+\section{Introduction}
+Security analysts track a continuous stream of news about breaches, ransomware campaigns, phishing operations and newly disclosed or patched vulnerabilities. Extracting these events automatically requires more than labelling whole articles: one article usually reports several events, and an analyst needs to know which sentence and which phrase support each one.
+
+This project began as \emph{Event Detection in News Articles Using NLP and LLMs}. The first implementation started from a large, insufficiently annotated news corpus and combined named-entity recognition, heuristic event extraction, pretrained question answering and binary event classification. It failed for three reasons: there was no reliable supervised dataset, the prediction task was not precisely defined, and there was no defensible evaluation protocol. We rebuilt the project around an existing annotated corpus and a single, precisely scored task.
+
+The task is \textbf{event detection} (ED) in the sense used by ACE~\cite{ace} and the TAC KBP event-nugget track~\cite{tackbp}: \emph{trigger identification} plus \emph{event-type classification}. Given text, the system returns every trigger as a half-open character span together with one of five CASIE event types; text with no supported event yields an empty list. Event arguments, coreference and realis prediction are out of scope.
+
+The course guidelines place the project in the category \emph{Fine-Tuning Small Language Models}, which requires pretrained models (no training from scratch) and a comparison of a base model and its fine-tuned version on a held-out test set. We therefore evaluate the same 1.5B-parameter instruction model before and after parameter-efficient fine-tuning, and we place this comparison next to strong supervised encoders and a simple lexicon baseline so that the result can be interpreted.
+
+Our contributions are: (1) an audit of CASIE that quantifies offset errors, span structure, class balance, duplicates and annotation consistency, and a char-offset gold standard proven identical to TextEE's; (2) a single scorer, grounding procedure and statistical protocol shared by token-classification and generative models; (3) a controlled base-versus-fine-tuned comparison of Qwen2.5-1.5B-Instruct; and (4) an error analysis that separates boundary errors, type errors, missing gold annotations and generative-output failures.
+
+%=====================================================================
+\section{Related Work}
+Supervised event detection has been studied mainly on ACE 2005~\cite{ace}, first with feature-based and convolutional models~\cite{dmcnn} and later with pretrained transformer encoders such as BERT~\cite{bert}, usually framed as token classification with BIO tags~\cite{bio}. CASIE~\cite{casie} introduced a cybersecurity corpus of 1,000 news articles annotated with event nuggets (triggers), five event subtypes, 20 argument types and realis values (Actual, Other, Generic), together with a neural extraction pipeline. TextEE~\cite{textee} re-processed CASIE and other event-extraction datasets into a common token-level format with fixed document-level splits and a shared scorer, to make results comparable across papers. We use TextEE for segmentation, splits and scoring definitions, but keep CASIE's original character offsets as the source of truth.
+
+For the models we use RoBERTa~\cite{roberta} and DistilBERT~\cite{distilbert} encoders, the Qwen2.5 instruction-tuned language models~\cite{qwen25}, and low-rank adaptation (LoRA)~\cite{lora}, implemented with Hugging Face Transformers~\cite{transformers} and PEFT~\cite{peft}.
+
+%=====================================================================
+\section{Dataset and Audit}
+\subsection{Source and provenance}
+CASIE~\cite{casie} contains 1,000 English news articles published 2017--2019 (715 from 2017, 270 from 2018, 15 from 2019), each with a JSON annotation file. We use CASIE commit \texttt{2c8beef} and TextEE commit \texttt{567baa9}. Annotation offsets index the JSON \texttt{content} field, not the accompanying \texttt{.txt} file, whose whitespace and markup differ. CASIE has no license file (its authors ask users to cite the paper); the articles are third-party news text, so we do not redistribute them and instead ship a script that downloads and processes the pinned versions. TextEE is Apache-2.0 licensed.
+
+The corpus has 8,485 event mentions in 3,903 coreference clusters (``hoppers''). Every document contains at least one event. Document length ranges from 57 to 1,086 words (median 360, 95th percentile 658). All 1,000 annotation files parse, share one schema, and map without exception to the five types in Table~\ref{tab:types}. One document (10002, six events, including the only malformed realis value \texttt{General}) is absent from TextEE's token map and is excluded.
+
+\begin{table}[t]
+\centering
+\caption{Event types, raw mention counts, and split-1 counts after cleaning}
+\label{tab:types}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Type & Raw & Train & Dev & Test \\
+\midrule
+Attack.Databreach & 1,786 & 1,254 & 252 & 267 \\
+Attack.Phishing & 1,564 & 1,082 & 257 & 223 \\
+Attack.Ransom & 1,585 & 1,140 & 189 & 253 \\
+Discover.Vulnerability & 2,132 & 1,509 & 310 & 309 \\
+Patch.Vulnerability & 1,418 & 986 & 213 & 216 \\
+\midrule
+Total & 8,485 & 5,971 & 1,221 & 1,268 \\
+Documents & 1,000 & 699 & 149 & 149 \\
+Segments & -- & 1,045 & 218 & 218 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Offset validation}
+For every mention we tested whether \texttt{content[start:end]} equals the annotated trigger text. 8,171 mentions (96.3\%) match exactly. In 30 documents \emph{every} mention is shifted by one character (305 mentions); this is a systematic per-document error, and we repair it by subtracting one, as TextEE does. Nine mentions in three documents (464, 996, 999) cannot be repaired and are dropped. One further mention (document 10360) crosses a TextEE segment boundary and is dropped. No trigger is empty or has leading or trailing whitespace.
+
+We rebuilt TextEE's split-1 gold as character tuples (document, start, end, type) and compared them with our repaired annotations: both contain exactly 8,469 triggers, with no differences other than the ten dropped mentions. Our character-level gold is therefore in one-to-one correspondence with TextEE's token-level gold, and our scorer is equivalent to TextEE's trigger-classification metric. TextEE's published statistics also reproduce exactly for all five of its splits.
+
+\subsection{Span structure}
+No two triggers in the corpus share a span, nest, or cross: there are zero identical-span pairs (same or different type), zero nested pairs and zero crossing pairs, and every trigger is one contiguous span. Consequently an 11-tag BIO scheme (B/I for five types, plus O) represents the gold \emph{without loss}. Triggers are often long: 55.2\% are multi-word (1 word: 3,801; 2: 2,802; 3: 1,418; 4+: 464), ranging from 43\% for Discover to 73\% for Ransom, so exact-span scoring is sensitive to boundaries.
+
+Boundary annotation is inconsistent. 803 triggers (9.5\%) begin with a determiner or possessive, and 83 head phrases occur both with and without one (e.g., ``ransomware attack'' 57 times with an article and 39 without; ``data breach'' 35 and 50). This caps the attainable exact-match score.
+
+\subsection{Manual label check}
+We read 60 randomly sampled mentions in context. The event type was plausible in 57--60 of them (borderline: ``claims'' as Discover, ``a deanonymization attack'' as Databreach). Boundaries were sometimes extended (``came to public'', ``are also affected''), and at least one realis label was wrong (a future patch labelled Actual). Reporting verbs are sometimes annotated as triggers (``said'' is a Discover trigger 75 times).
+
+\subsection{Class distribution and imbalance}
+Type imbalance is mild: the largest type has 1.5 times the mentions of the smallest, and the smallest test class still has 216 triggers. We therefore did not re-weight event types. The real imbalance is elsewhere (Table~\ref{tab:imbalance}): only 3.6\% of words lie inside a trigger, and 63.2\% of sentences contain no event. Predicting ``no event'' everywhere would give about 96\% token accuracy, so token accuracy is never reported. Multi-event sentences are common: of 16,488 sentences, 4,130 contain one event, 1,551 two, 325 three, 55 four and 9 five or more. Because every document contains an event, document-level false positives on event-free text cannot be measured in-domain; we report a sentence-level proxy instead.
+
+\begin{table}[t]
+\centering
+\caption{Where the imbalance lies}
+\label{tab:imbalance}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Level & With event & Without & Share with event \\
+\midrule
+Documents & 999 & 0 & 100\% \\
+Sentences & 6,070 & 10,418 & 36.8\% \\
+Word tokens & 15,839 & 420,595 & 3.6\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Realis is strongly correlated with type (Table~\ref{tab:realis}): 54\% of phishing triggers are Generic (e.g., descriptions of how phishing typically works), against 3\% of Discover triggers. All three realis values are kept as positive events; realis is stored only for analysis.
+
+\begin{table}[t]
+\centering
+\caption{Realis distribution by event type (all 8,485 mentions)}
+\label{tab:realis}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Type & Actual & Other & Generic \\
+\midrule
+Attack.Databreach & 1,018 & 304 & 464 \\
+Attack.Phishing & 650 & 72 & 842 \\
+Attack.Ransom & 744 & 186 & 655 \\
+Discover.Vulnerability & 1,831 & 238 & 63 \\
+Patch.Vulnerability & 1,010 & 325 & 82 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Lexical difficulty}
+There are 2,882 distinct trigger strings; 92 occur with more than one type, covering 769 mentions (9.1\%). More importantly, typical trigger words are frequently \emph{not} annotated: ``said'' lies inside a trigger in 5\% of its 1,669 occurrences, ``attack'' 29\% of 1,001, ``found'' and ``fix'' 39\%, ``phishing'' 59\% and ``breach'' 56\%, and ``ransom'', ``patched'' and ``exploited'' 83--85\%. Whether a word is a trigger depends on context, so keyword matching should have limited precision.
+
+\subsection{Duplicates and leakage}
+We compared all document pairs by URL, title and 5-word shingle overlap. Table~\ref{tab:dups} lists the pairs found. Documents 2663 (train) and 891 (test) are templated vendor bulletins with 0.89 containment, a cross-split near-duplicate in split~1; 1554 is an exact duplicate of 1530. Both 2663 and 1554 were \textbf{removed from training only}, leaving the test set identical to TextEE's. Two same-URL groups (10073/10074/10075 and 10047/10048) have different content (metadata errors) and were kept. Across TextEE's five splits, the number of cross-split true duplicates is 1, 4, 1, 2 and 3; split~1 is among the cleanest and is the standard benchmark split, so we use it. TextEE splits are random by document, and the year mix is similar across partitions (71--74\% from 2017), so temporal generalization is not tested.
+
+\begin{table}[t]
+\centering
+\caption{Duplicate and near-duplicate document pairs (5-word shingle containment)}
+\label{tab:dups}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrl@{}}
+\toprule
+Pair & Relation & Cont. & Split 1 \\
+\midrule
+1530 / 1554 & identical article & 1.00 & train / train \\
+10085 / 1520 & same story, two versions & 0.94 & train / train \\
+797 / 798 & near-duplicate & 0.93 & train / train \\
+2663 / 891 & templated bulletins & 0.89 & \textbf{train / test} \\
+10059 / 1674 & same incident, two outlets & 0.71 & train / train \\
+10115 / 10119 & related stories & 0.59 & train / train \\
+10230 / 10340 & related stories & 0.57 & train / train \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%=====================================================================
+\section{Data Preparation}
+Each document is split into TextEE's segments: groups of whole Stanza~\cite{stanza} sentences sized to at most 480 RoBERTa-large subtokens (1,483 segments; mean 294 words, maximum 463). Each segment record stores its text, its offset in the document, Stanza word offsets, and its events as half-open character offsets relative to the segment, with type, trigger text and realis. The final data (Table~\ref{tab:types}) has 5,971 / 1,221 / 1,268 triggers in train / dev / test.
+
+The preparation is covered by automated tests: (1) every gold span satisfies \texttt{text[start:end] == trigger}; (2) every segment text equals the corresponding slice of the original CASIE content; (3) no document appears in two splits, 2663 and 1554 are absent from training, and test document 891 is present; (4) dev and test gold equal TextEE's gold exactly, and training gold differs only by the two removed documents; (5) BIO encoding followed by decoding reproduces every gold span; (6) after sub-word windowing, merging one-hot gold ``logits'' back to words reproduces gold exactly (F1~=~1.0); and (7) unit tests of the scorer and grounding procedure. All tests pass.
+
+%=====================================================================
+\section{Evaluation Protocol}
+\textbf{Primary metric.} Micro precision, recall and F1 over the set of predicted and gold tuples (segment, start, end, type), i.e., exact character span \emph{and} type. Because gold contains no duplicate spans, set semantics lose nothing, and the metric equals TextEE's trigger-classification score.
+
+\textbf{Secondary metrics.} Span-only F1 (type ignored; TextEE trigger identification); macro-F1 over the five types; per-type precision, recall and F1; an overlap-tolerant F1 in which a prediction matches a same-type gold span it overlaps (a diagnostic for boundary noise only); recall by realis; and the share of event-free test sentences (1,479) that receive any prediction.
+
+\textbf{Uncertainty.} 95\% confidence intervals come from a bootstrap~\cite{bootstrap} with 1,000 resamples of the 149 test \emph{documents} (the unit of independence). Model differences use a paired bootstrap on the same resamples; we report the 95\% interval of the F1 difference.
+
+\textbf{Selection.} All choices (lexicon threshold, encoder epoch, encoder seed, LoRA epoch) were made on dev. Each pre-specified model was scored on test once.
+
+\textbf{Generative output.} Generative models output a JSON list of \{type, trigger\} objects in text order. A tolerant parser strips code fences, parses the outermost list, and otherwise salvages complete objects; type names are matched case-insensitively. Code, not the model, assigns offsets: each trigger string takes its first free (non-overlapping) exact occurrence after the previous match, or else its first free occurrence anywhere. Applied to the gold trigger strings, this grounding reproduces gold at F1 0.988 (dev) and 0.995 (test), so it introduces almost no error. Every invalid-type or ungrounded item is counted as a \textbf{false positive}; parse failures are counted and reported.
+
+%=====================================================================
+\section{Models and Training}
+\subsection{E0: trigger lexicon}
+All trigger strings in training are collected with their most frequent type and their \emph{annotation rate}: annotated occurrences divided by all word-bounded occurrences in training text. At inference, strings whose rate exceeds a threshold are matched case-insensitively, longest first, without overlap. The threshold was chosen on dev from \{0, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.6\}; the optimum, 0.2, lies inside the grid (dev F1 0.483).
+
+\subsection{E1, E2: encoder token classification}
+DistilBERT-cased~\cite{distilbert} (65.2M parameters) and RoBERTa-base~\cite{roberta} (124.1M) are fine-tuned for 11-tag BIO classification over Stanza words, labelling the first sub-token of each word. Segments longer than 512 sub-tokens are split into overlapping windows (stride 128); each word takes its prediction from the window in which it lies farthest from an edge. Decoding is lenient: an I- tag that does not continue a span of the same type starts a new span. Training uses AdamW, batch size 16, 8 epochs, linear decay with 10\% warm-up, weight decay 0.01, mixed precision, and learning rate $5\times10^{-5}$ (DistilBERT) or $3\times10^{-5}$ (RoBERTa). After each epoch the model is scored on dev, and the best epoch is kept. Each model is trained with seeds 13, 21 and 42.
+
+\subsection{B0--B2: Qwen2.5-1.5B-Instruct}
+The generative track uses Qwen2.5-1.5B-Instruct~\cite{qwen25}. A system prompt defines the five types with example cues, asks for triggers copied exactly from the text, includes actual, planned, hypothetical and generic mentions, and specifies the JSON output (an empty list when there are no events).
+\begin{itemize}
+\item \textbf{B0 (base, zero-shot):} the pretrained checkpoint with this prompt.
+\item \textbf{B1 (base, 3-shot):} the same, with three training segments as demonstrations, chosen deterministically as the shortest segments that together cover all five types.
+\item \textbf{B2 (fine-tuned):} the same checkpoint with a LoRA~\cite{lora} adapter, prompted zero-shot.
+\end{itemize}
+B0, B1 and B2 share the prompt, output schema, greedy decoding (maximum 768 new tokens), parser, grounding and scorer. The base model is the identical pretrained Instruct checkpoint used under the adapter, as required by the guidelines. The prompt was written once and not tuned.
+
+The adapter has rank 16, $\alpha = 32$, dropout 0.05, and targets all attention and MLP projections (q, k, v, o, gate, up, down): 18.5M trainable parameters, 1.18\% of 1.56B. Training examples are full chat sequences (prompt plus target JSON and end token), with the loss on the target only; all 1,045 training segments fit within 2,048 tokens (longest 1,264). We used learning rate $2\times10^{-4}$ with cosine decay and 5\% warm-up, batch size 1 with 16-step gradient accumulation (effective batch 16), gradient checkpointing, fp16 (the T4 GPU does not support bf16), and seed 13. The base weights were kept in 16-bit precision rather than quantized, since a 1.5B model fits in GPU memory; this is plain LoRA, not QLoRA. Training ran for \textbf{one epoch} (66 optimizer steps), for the reasons in Section~\ref{sec:compute}.
+
+\subsection{Compute and execution history}
+\label{sec:compute}
+Encoders were trained on a Google Colab Pro GPU; each run took 77\,s (DistilBERT) or 131\,s (RoBERTa), and test inference took 1.8\,s or 3.1\,s for all 218 segments.
+
+The generative track met several practical problems, which we report because they shaped the final configuration. (1) On Colab, the first LoRA run crashed before training because the pre-installed \texttt{torchao} library (0.10.0) was incompatible with the installed PEFT version; uninstalling it fixed the problem. (2) On a Colab T4, the original configuration (batch 4, accumulation 4) ran at about 70\,s per step with repeated out-of-memory retries, and the runtime disconnected at step 32 of 132, losing all progress because checkpoints were saved only at epoch ends on temporary disk. We switched to batch 1 with accumulation 16 (the same effective batch), checkpoints every 22 steps, and automatic resumption. (3) The Colab compute allowance then ran out, and the final run was executed on a Kaggle T4. To finish before the deadline, the planned 3 epochs were reduced to 2 and then to 1. Training took 3,972\,s (66\,min). The base-model dev runs on Colab completed but their files were not collected, so B0 and B1 have test results only; an 8-segment dev check of B0 had already shown F1 0.0, with 51 of 79 predicted triggers not found in the text.
+
+%=====================================================================
+\section{Results}
+
+\begin{table*}[t]
+\centering
+\caption{Held-out test results (1,268 gold triggers, 218 segments, 149 documents). F1 is exact span + type; CI is the 95\% document-level bootstrap interval. Encoder rows use the seed with the best dev F1; seed means are given in the text.}
+\label{tab:main}
+\begin{tabular}{@{}llrrcrrrrr@{}}
+\toprule
+ID & Model & Dev F1 & Test F1 & 95\% CI & P & R & Macro-F1 & Span-only F1 & Overlap F1 \\
+\midrule
+E0 & Trigger lexicon (threshold 0.2) & 0.483 & 0.484 & 0.453--0.517 & 0.482 & 0.486 & 0.485 & 0.492 & 0.605 \\
+E1 & DistilBERT-cased, seed 42 & 0.589 & 0.601 & 0.571--0.631 & 0.564 & 0.644 & 0.605 & 0.606 & 0.745 \\
+E2 & RoBERTa-base, seed 13 & 0.651 & \textbf{0.659} & 0.631--0.685 & 0.611 & 0.715 & 0.662 & 0.661 & 0.790 \\
+\midrule
+B0 & Qwen2.5-1.5B-Instruct, zero-shot & -- & 0.025 & 0.015--0.036 & 0.026 & 0.024 & 0.034 & 0.029 & 0.074 \\
+B1 & Qwen2.5-1.5B-Instruct, 3-shot & -- & 0.016 & 0.011--0.022 & 0.010 & 0.035 & 0.037 & 0.018 & 0.059 \\
+B2 & Qwen2.5-1.5B-Instruct + LoRA (1 epoch) & 0.214 & \textbf{0.240} & 0.212--0.269 & 0.195 & 0.312 & 0.320 & 0.261 & 0.337 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/fig_test_f1.pdf}
+\caption{Test F1 with 95\% bootstrap confidence intervals.}
+\label{fig:f1}
+\end{figure}
+
+Table~\ref{tab:main} and Fig.~\ref{fig:f1} give the held-out results. The encoders are stable across seeds: E1 scores $0.584\pm0.004$ on dev and $0.597\pm0.004$ on test (mean $\pm$ standard deviation over 3 seeds; individual test F1 0.591, 0.599, 0.601), and E2 scores $0.645\pm0.005$ and $0.654\pm0.004$ (0.659, 0.656, 0.649). The paired bootstrap shows that each encoder step is significant: E1 $-$ E0 = +0.086 to +0.147, E2 $-$ E1 = +0.035 to +0.080, and E2 $-$ E0 = +0.146 to +0.204 (95\% intervals; no resample has a difference $\le 0$). RoBERTa-base is the selected model.
+
+Per-type test F1 (Table~\ref{tab:pertype}) is fairly even. For every non-trivial model, Patch.Vulnerability scores highest, consistent with its relatively fixed vocabulary (``patched'', ``fixed'', ``released'').
+
+\begin{table}[t]
+\centering
+\caption{Per-type test F1}
+\label{tab:pertype}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Type & E0 & E1 & E2 & B0 & B1 & B2 \\
+\midrule
+Databreach & 0.520 & 0.587 & 0.604 & 0.044 & 0.036 & 0.296 \\
+Phishing & 0.505 & 0.604 & 0.678 & 0.060 & 0.027 & 0.276 \\
+Ransom & 0.461 & 0.573 & 0.638 & 0.038 & 0.065 & 0.328 \\
+Discover & 0.461 & 0.578 & 0.651 & 0.004 & 0.015 & 0.293 \\
+Patch & 0.479 & 0.682 & 0.742 & 0.024 & 0.042 & 0.410 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Base versus fine-tuned language model}
+Fine-tuning raised the test F1 of Qwen2.5-1.5B-Instruct from 0.025 (zero-shot) and 0.016 (3-shot) to 0.240, roughly a tenfold increase. Both differences are far outside sampling noise (B2 $-$ B0 = +0.186 to +0.246; B2 $-$ B1 = +0.196 to +0.254). The gain holds for every type and for precision and recall alike. Fine-tuning therefore clearly helps on this task.
+
+It does not make the small model competitive. B2 is below the lexicon baseline (B2 $-$ E0 = $-$0.278 to $-$0.208) and far below RoBERTa-base (B2 $-$ E2 = $-$0.451 to $-$0.384). Three demonstrations did not help the base model: B1 produced almost four times as many items as B0 and most of them could not be grounded.
+
+\subsection{Reliability of generative output}
+Table~\ref{tab:gen} breaks down the generated items. ``Repeats'' are ungrounded items identical to an item already grounded in the same segment, i.e., the model looping on one trigger (in one test output, a single trigger is listed dozens of times until the length limit). ``Never in text'' items do not occur verbatim in the segment: B2's examples include paraphrases (``poised as'' for ``posed as''), inflected forms (``finds''), non-contiguous word sequences (``were stolen'' when the text separates the words; 87 such cases) and case changes (17 cases).
+
+\begin{table}[t]
+\centering
+\caption{Generated items on test (218 segments)}
+\label{tab:gen}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & B0 & B1 & B2 \\
+\midrule
+Items generated & 1,156 & 4,306 & 2,029 \\
+Invalid type & 2 & 77 & 0 \\
+Not locatable in text & 542 & 3,123 & 811 \\
+\quad repeats of a found item & 101 & 1,554 & 531 \\
+\quad never in text & 441 & 1,569 & 280 \\
+Outputs cut at 768 tokens & 9 & 69 & 14 \\
+Outputs needing JSON repair & 17 & 76 & 16 \\
+Seconds per segment (T4) & 4.18 & 11.84 & 5.01 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Fine-tuning removed invalid types entirely and reduced never-in-text items from 441 to 280, but introduced many repetition loops. As a post-hoc diagnostic (not pre-specified), we re-scored all three conditions without counting repeats: B2 rises to 0.286 (CI 0.258--0.312), B1 to 0.022 and B0 to 0.026. This changes no ranking; B2 remains far below the encoders. Generative inference was also slower: about 5\,s per segment on a T4 versus 0.014\,s for RoBERTa on the Colab GPU (different hardware, so only the order of magnitude is meaningful).
+
+%=====================================================================
+\section{Error Analysis}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/fig_errors.pdf}
+\caption{Test error taxonomy (greedy one-to-one matching, exact span first). For B2, only grounded predictions are shown; its 811 ungrounded items are additional false positives.}
+\label{fig:errors}
+\end{figure}
+
+We matched predictions to gold greedily: exact span first (correct or wrong type), then overlapping spans (boundary errors); unmatched predictions are spurious and unmatched gold triggers are missed (Fig.~\ref{fig:errors}).
+
+\textbf{Type is rarely the problem.} RoBERTa makes only 3 predictions with the right span and wrong type, plus 1 overlapping span with a wrong type, and its span-only F1 (0.661) is almost equal to its full F1 (0.659). DistilBERT (6 wrong-type) and the lexicon (11) behave similarly. Errors concern \emph{where} a trigger starts and ends and \emph{whether} a mention counts as an event.
+
+\textbf{Boundaries.} RoBERTa has 181 boundary errors. In 100 the prediction lies inside the gold span (``paid'' for ``paid out'', ``fix'' for ``completely fix'', ``ransom'' for ``expected as ransom''), and in 58 it contains the gold span (``were sent from'' for ``were sent''). Only 21 differ just by a leading article or possessive, so the article inconsistency found in the audit explains little of the boundary error. The overlap-tolerant F1 (0.790 for RoBERTa) shows how much exact matching penalizes boundary disagreement.
+
+\textbf{False positives and missing gold.} RoBERTa produces 393 spurious predictions. We sampled 30 at random and judged each against the CASIE type definitions (one annotator, not blind to the model output). Twenty-one (70\%; 95\% Wilson interval 52--83\%) were plausible event mentions that the gold annotation omits, for example ``the theft'' of voter data, a previously ``leaked'' record set, ``installed the patches'', ``reproduce the bug'' and ransom ``payment''. Nine were genuine model errors: fragments of other words (``-2'' from ``W-2'', ``information'' from ``information-stealing''), ``Phishing'' inside a malware name, and ``disclosed'' used for spyware rather than a vulnerability. Exact-match precision therefore probably understates true precision, but because the sample is small and single-judge, we did not adjust any score.
+
+\textbf{Misses.} RoBERTa misses 176 gold triggers. Many are annotation choices that are hard to learn from context, such as reporting verbs labelled as discovery events (``explained'', ``wrote'', ``warning'') and descriptive noun phrases (``two different incidents'', ``the forums hacked'').
+
+\textbf{Realis and event-free sentences.} RoBERTa's recall is 0.741 for Actual, 0.682 for Other and 0.668 for Generic events (DistilBERT 0.678 / 0.601 / 0.579; lexicon 0.498 / 0.468 / 0.464): non-actual mentions are harder. Of the 1,479 event-free test sentences, 11.4\% receive at least one RoBERTa prediction (DistilBERT 11.3\%, lexicon 18.2\%); given the adjudication above, part of this is again unannotated events.
+
+\textbf{Fine-tuned language model.} Among B2's grounded predictions, 395 are correct, 35 have the right span but wrong type, 161 are boundary errors (114 inside the gold span, 36 containing it, 8 differing only by an article) and 618 are spurious; 668 gold triggers (53\%) are missed. B2 thus fails on all three fronts: it misses most events, it proposes many spurious or unusable triggers, and it confuses types ten times more often than RoBERTa.
+
+%=====================================================================
+\section{Training Behavior}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/fig_encoder_dev.pdf}
+\caption{Encoder dev F1 after each epoch, three seeds each.}
+\label{fig:dev}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/fig_lora_loss.pdf}
+\caption{LoRA training loss of B2 (Kaggle T4, logged every 10 steps).}
+\label{fig:loss}
+\end{figure}
+
+All encoder runs score F1 near 0 after the first epoch (Fig.~\ref{fig:dev}): with 96\% of words outside triggers, the model first predicts ``no event'' everywhere. Dev F1 then rises steeply and plateaus between epochs 5 and 8, while training loss keeps falling (RoBERTa: 0.23 after epoch 1 to about 0.03 after epoch 8). Seeds agree closely, and the dev plateau shows no sign of severe overfitting within 8 epochs. The selected epochs were 6 (DistilBERT seed 13), 7 (seed 21), 8 (seed 42) and 7, 7 and 8 for RoBERTa.
+
+B2's training loss on target tokens fell from 0.44 at step 10 to 0.24 at step 50--60 (Fig.~\ref{fig:loss}) and was still decreasing slowly at the end of the single epoch. Whether more epochs would substantially improve B2 or reduce its repetition loops was not tested.
+
+%=====================================================================
+\section{Discussion}
+On this dataset, a 124M-parameter encoder fine-tuned for token classification is far better than a 1.5B-parameter generative model fine-tuned briefly with LoRA, and it is also faster and cheaper to train. Three properties of the task favor the encoder: triggers must be copied exactly, often as multi-word spans; text segments contain several events each (5.8 on average per test segment); and boundary conventions are idiosyncratic. A token classifier predicts a label for every word directly and cannot invent text, whereas the generative model must reproduce exact strings in a structured list, and every deviation (a paraphrase, an inflection, a loop) becomes a false positive under exact-span scoring.
+
+The base-versus-fine-tuned comparison is nonetheless informative: the untuned 1.5B model essentially cannot perform the task with our prompt, and one epoch of LoRA training on 1,045 segments brings it to about half the lexicon baseline's score, with no invalid types. The remaining gap is dominated by output reliability rather than understanding of event types alone.
+
+The audit was decisive for the credibility of the results. Without the offset repair, 305 gold triggers would have been unmatchable; without the leakage check, a near-duplicate of a test document would have stayed in training; and without the equivalence test, we could not claim comparability with TextEE.
+
+%=====================================================================
+\section{Limitations}
+\begin{itemize}
+\item One corpus and one random document split; articles are from 2017--2019 and temporal generalization is not tested. Pretrained models may have seen CASIE articles or the repository, which could affect base-model scores.
+\item The language model was trained for only one epoch with one seed on a T4 because of compute and time limits; the prompt was not tuned, and decoding settings such as repetition penalties were not explored. B2 should be read as a short LoRA fine-tune of a 1.5B model, not the ceiling of small language models.
+\item B0 and B1 lack collected dev results, and the planned epoch selection for B2 reduced to a single epoch.
+\item The gold annotation is imperfect: inconsistent boundaries, apparently missing events and some wrong realis labels cap exact-match scores.
+\item No event-free documents exist in CASIE, so false-positive behavior on non-cybersecurity news is unmeasured.
+\item The false-positive adjudication covers 30 cases judged by one person.
+\item The encoder seeds were selected on dev, and the reported best-seed test scores are therefore slightly optimistic relative to the seed means; both are reported.
+\item No demonstration application was built; the guidelines make the interface optional.
+\end{itemize}
+
+%=====================================================================
+\section{Reproducibility and Ethics}
+All code is in the project repository: \texttt{src/eventdet/} (scorer, BIO conversion, grounding, lexicon, encoder and language-model training and inference), \texttt{scripts/} (audit, data preparation, analysis, figures and notebook builders) and \texttt{tests/}. Notebook \texttt{01\_encoder\_colab} runs E1/E2; \texttt{03\_slm\_qwen\_kaggle} runs B0--B2 (\texttt{02\_slm\_qwen\_colab} is the Colab version). Data sources are pinned to fixed commits, predictions and raw generative outputs for every reported run are stored in \texttt{results/}, and all scores in this paper are recomputed from those files by \texttt{analyze.py} and \texttt{analyze\_slm.py} (the recomputed B0--B2 scores match the notebook outputs exactly).
+
+The articles are third-party news; we use them for research only and do not redistribute them. The system extracts public-event mentions; it does not identify individuals, but its output should not be used for operational decisions without human review given the error rates above.
+
+%=====================================================================
+\section{Conclusion}
+We rebuilt a failed event-detection project on an audited, leakage-controlled version of CASIE with an exact-span evaluation shared by all models. RoBERTa-base token classification is the best system (test F1 0.659), clearly ahead of DistilBERT (0.601) and a trigger lexicon (0.484). For the required comparison, LoRA fine-tuning improved Qwen2.5-1.5B-Instruct from 0.025 to 0.240, a large and significant gain that still leaves the model below the lexicon baseline, mainly because 40\% of its generated triggers cannot be located in the text. Future work should train the language model longer and with repetition control, constrain generation to copy spans from the input, and re-annotate a sample of the test set to measure how much of the remaining error is missing gold annotation.
+
+%=====================================================================
+\appendices
+\section{Course-Guideline Compliance}
+\begin{table}[h]
+\centering
+\caption{Guideline requirements and how they are met}
+\label{tab:compliance}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright}p{0.40\columnwidth}>{\raggedright\arraybackslash}p{0.53\columnwidth}@{}}
+\toprule
+Requirement & How it is met \\
+\midrule
+Project in one listed category & Fine-Tuning Small Language Models \\
+Use pretrained models; no training from scratch & DistilBERT, RoBERTa-base, Qwen2.5-1.5B-Instruct, all pretrained \\
+Fine-tune a 1B--3B model with PEFT/LoRA (recommended) & Qwen2.5-1.5B-Instruct + LoRA \\
+Compare base vs fine-tuned on a held-out test set & B0/B1 vs B2, identical prompt, scorer and 218 test segments \\
+Small, clean, manageable dataset; no heavy scraping & CASIE (1,000 articles), audited; no scraping \\
+Demonstrate methodology and results & audit, leakage control, CIs, paired tests, error analysis \\
+Streamlit/Gradio interface (optional) & not built \\
+Colab/Kaggle GPUs (permitted) & Colab Pro and Kaggle T4 \\
+Register idea; groups of 2--3 & registered \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Hyperparameters}
+\textbf{Encoders:} max length 512, stride 128, batch 16, 8 epochs, AdamW, linear schedule, 10\% warm-up, weight decay 0.01, fp16; lr $5\times10^{-5}$ (DistilBERT), $3\times10^{-5}$ (RoBERTa); seeds 13, 21, 42. \textbf{LoRA:} r = 16, $\alpha$ = 32, dropout 0.05, targets q/k/v/o/gate/up/down projections; lr $2\times10^{-4}$, cosine, 5\% warm-up; batch 1 $\times$ accumulation 16; 1 epoch (66 steps); fp16; gradient checkpointing; max length 2,048; checkpoint every 22 steps; seed 13. \textbf{Generation:} greedy, max 768 new tokens, batch 16 (8 for 3-shot). \textbf{Lexicon:} rate threshold 0.2.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

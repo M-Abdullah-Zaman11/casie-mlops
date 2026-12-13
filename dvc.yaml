@@ -1,0 +1,49 @@
+stages:
+  fetch:
+    cmd: python scripts/fetch_raw.py --out ${data.raw_dir} --casie-commit ${data.casie_commit} --textee-commit ${data.textee_commit}
+    params:
+      - data
+    outs:
+      - data/raw
+  prepare:
+    cmd: python scripts/prepare_data.py --casie data/raw/CASIE/data/annotation --textee data/raw/TextEE/data/preprocessing/casie --out data/processed
+    deps:
+      - scripts/prepare_data.py
+      - data/raw
+    outs:
+      - data/processed
+  lexicon_e0:
+    cmd: python scripts/run_lexicon.py
+    deps:
+      - scripts/run_lexicon.py
+      - src/eventdet
+      - data/processed
+    metrics:
+      - results/E0_lexicon.json:
+          cache: false
+  train_e1:
+    cmd: python -m eventdet.train_encoder --model ${train.e1.model} --data data/processed --out runs/E1 --seed ${train.e1.seed} --epochs ${train.e1.epochs} --lr ${train.e1.lr} --bs ${train.e1.bs} --eval_test --mlflow --experiment ${tracking.experiment} --run_name E1_s${train.e1.seed}
+    deps:
+      - src/eventdet
+      - data/processed
+    params:
+      - train.e1
+      - tracking
+    outs:
+      - runs/E1/best
+    metrics:
+      - runs/E1/results.json:
+          cache: false
+  train_e2:
+    cmd: python -m eventdet.train_encoder --model ${train.e2.model} --data data/processed --out runs/E2 --seed ${train.e2.seed} --epochs ${train.e2.epochs} --lr ${train.e2.lr} --bs ${train.e2.bs} --eval_test --mlflow --experiment ${tracking.experiment} --run_name E2_s${train.e2.seed} --register_as ${tracking.registry_name_encoder}
+    deps:
+      - src/eventdet
+      - data/processed
+    params:
+      - train.e2
+      - tracking
+    outs:
+      - runs/E2/best
+    metrics:
+      - runs/E2/results.json:
+          cache: false

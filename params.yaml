@@ -1,0 +1,22 @@
+data:
+  raw_dir: data/raw
+  casie_commit: 2c8beef56d48e8de6599891c6a5e0e5f0d82e20c
+  textee_commit: 567baa9bf8461daf9d53c8afc5bbf3938b365dd3
+
+tracking:
+  experiment: casie-event-detection
+  registry_name_encoder: casie-event-detector
+
+train:
+  e1:
+    model: distilbert/distilbert-base-cased
+    lr: 5.0e-05
+    epochs: 8
+    bs: 16
+    seed: 13
+  e2:
+    model: FacebookAI/roberta-base
+    lr: 3.0e-05
+    epochs: 8
+    bs: 16
+    seed: 13

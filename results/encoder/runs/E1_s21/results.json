@@ -1,0 +1,210 @@
+{
+ "config": {
+  "model": "distilbert/distilbert-base-cased",
+  "data": "data/processed",
+  "out": "runs/E1_s21",
+  "seed": 21,
+  "epochs": 8,
+  "lr": 5e-05,
+  "bs": 16,
+  "max_len": 512,
+  "stride": 128,
+  "eval_test": true
+ },
+ "epochs": [
+  {
+   "epoch": 1,
+   "dev_f1": 0.0,
+   "dev_id_f1": 0.0,
+   "train_loss": 0.22845067977905273
+  },
+  {
+   "epoch": 2,
+   "dev_f1": 0.4307832422586521,
+   "dev_id_f1": 0.43897996357012753,
+   "train_loss": 0.10646319389343262
+  },
+  {
+   "epoch": 3,
+   "dev_f1": 0.5351577347016344,
+   "dev_id_f1": 0.5366780691752185,
+   "train_loss": 0.07144481539726258
+  },
+  {
+   "epoch": 4,
+   "dev_f1": 0.5590891244601492,
+   "dev_id_f1": 0.5598743619945032,
+   "train_loss": 0.05894879102706909
+  },
+  {
+   "epoch": 5,
+   "dev_f1": 0.5594695399917116,
+   "dev_id_f1": 0.5594695399917116,
+   "train_loss": 0.043131285905838014
+  },
+  {
+   "epoch": 6,
+   "dev_f1": 0.5770308123249299,
+   "dev_id_f1": 0.5770308123249299,
+   "train_loss": 0.03299859464168549
+  },
+  {
+   "epoch": 7,
+   "dev_f1": 0.5786212238574748,
+   "dev_id_f1": 0.579395817195972,
+   "train_loss": 0.027688387036323547
+  },
+  {
+   "epoch": 8,
+   "dev_f1": 0.576219512195122,
+   "dev_id_f1": 0.5769817073170732,
+   "train_loss": 0.0255442351102829
+  }
+ ],
+ "train_seconds": 77.3,
+ "dev_infer_seconds": 1.87,
+ "dev": {
+  "trigger_cls": {
+   "precision": 0.5499265785609398,
+   "recall": 0.6134316134316135,
+   "f1": 0.5799457994579946,
+   "match": 749,
+   "pred": 1362,
+   "gold": 1221
+  },
+  "trigger_id": {
+   "precision": 0.5506607929515418,
+   "recall": 0.6142506142506142,
+   "f1": 0.5807200929152148,
+   "match": 750,
+   "pred": 1362,
+   "gold": 1221
+  },
+  "per_type": {
+   "Attack.Databreach": {
+    "precision": 0.5266666666666666,
+    "recall": 0.626984126984127,
+    "f1": 0.572463768115942,
+    "match": 158,
+    "pred": 300,
+    "gold": 252
+   },
+   "Attack.Phishing": {
+    "precision": 0.4568345323741007,
+    "recall": 0.49416342412451364,
+    "f1": 0.4747663551401869,
+    "match": 127,
+    "pred": 278,
+    "gold": 257
+   },
+   "Attack.Ransom": {
+    "precision": 0.504424778761062,
+    "recall": 0.6031746031746031,
+    "f1": 0.5493975903614459,
+    "match": 114,
+    "pred": 226,
+    "gold": 189
+   },
+   "Discover.Vulnerability": {
+    "precision": 0.6182965299684543,
+    "recall": 0.632258064516129,
+    "f1": 0.6251993620414673,
+    "match": 196,
+    "pred": 317,
+    "gold": 310
+   },
+   "Patch.Vulnerability": {
+    "precision": 0.6390041493775933,
+    "recall": 0.7230046948356808,
+    "f1": 0.6784140969162996,
+    "match": 154,
+    "pred": 241,
+    "gold": 213
+   }
+  },
+  "macro_f1": 0.5800482345150684,
+  "overlap_cls": {
+   "precision": 0.7019089574155654,
+   "recall": 0.782964782964783,
+   "f1": 0.7402245451025938,
+   "match": 956,
+   "pred": 1362,
+   "gold": 1221
+  },
+  "preds_in_eventless_segments": 19,
+  "n_ungrounded_or_invalid": 0
+ },
+ "test_infer_seconds": 1.84,
+ "test": {
+  "trigger_cls": {
+   "precision": 0.5730741540676746,
+   "recall": 0.6277602523659306,
+   "f1": 0.5991719984945427,
+   "match": 796,
+   "pred": 1389,
+   "gold": 1268
+  },
+  "trigger_id": {
+   "precision": 0.5745140388768899,
+   "recall": 0.6293375394321766,
+   "f1": 0.6006774557771923,
+   "match": 798,
+   "pred": 1389,
+   "gold": 1268
+  },
+  "per_type": {
+   "Attack.Databreach": {
+    "precision": 0.5217391304347826,
+    "recall": 0.6292134831460674,
+    "f1": 0.5704584040747029,
+    "match": 168,
+    "pred": 322,
+    "gold": 267
+   },
+   "Attack.Phishing": {
+    "precision": 0.6226415094339622,
+    "recall": 0.5919282511210763,
+    "f1": 0.6068965517241379,
+    "match": 132,
+    "pred": 212,
+    "gold": 223
+   },
+   "Attack.Ransom": {
+    "precision": 0.564748201438849,
+    "recall": 0.6205533596837944,
+    "f1": 0.5913370998116761,
+    "match": 157,
+    "pred": 278,
+    "gold": 253
+   },
+   "Discover.Vulnerability": {
+    "precision": 0.5613496932515337,
+    "recall": 0.5922330097087378,
+    "f1": 0.5763779527559055,
+    "match": 183,
+    "pred": 326,
+    "gold": 309
+   },
+   "Patch.Vulnerability": {
+    "precision": 0.6215139442231076,
+    "recall": 0.7222222222222222,
+    "f1": 0.6680942184154175,
+    "match": 156,
+    "pred": 251,
+    "gold": 216
+   }
+  },
+  "macro_f1": 0.6026328453563681,
+  "overlap_cls": {
+   "precision": 0.7134629229661628,
+   "recall": 0.7815457413249212,
+   "f1": 0.7459540835528794,
+   "match": 991,
+   "pred": 1389,
+   "gold": 1268
+  },
+  "preds_in_eventless_segments": 5,
+  "n_ungrounded_or_invalid": 0
+ },
+ "params": 65199371
+}

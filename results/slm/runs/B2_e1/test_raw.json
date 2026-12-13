@@ -1,0 +1,874 @@
+[
+ {
+  "wnd_id": "29_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"were able to conduct\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploiting\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"have stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}]"
+ },
+ {
+  "wnd_id": "59_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploits\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"finds\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploits\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"executes\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"analyse\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploits\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"drops\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"executes\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"then executes\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"downloads\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"executes\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"decrypts\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"uses\"}]"
+ },
+ {
+  "wnd_id": "59_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "61_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"asking for a ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the hacking campaign\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"a ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"obtain\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"have been going on\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeted\"}]"
+ },
+ {
+  "wnd_id": "61_1",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"the stolen\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"runs a script\"}]"
+ },
+ {
+  "wnd_id": "63_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"collecting\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"breaches\"}]"
+ },
+ {
+  "wnd_id": "70_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"trick\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"pretending to be\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"claiming to need\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"being from\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"claiming to need\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"poised as\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"making bogus phone calls\"}]"
+ },
+ {
+  "wnd_id": "81_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"have accessed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"read\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"craft\"}]"
+ },
+ {
+  "wnd_id": "134_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"compromise\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"tricking\"}]"
+ },
+ {
+  "wnd_id": "157_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"a browser exploit\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"turns it on\"}]"
+ },
+ {
+  "wnd_id": "198_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"sent\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"spear-phishing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"collect\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"upload\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"send\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"blackmail attempts\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"notified\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the stolen data\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"collect\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exfiltration\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"was arranged\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"collect\"}]"
+ },
+ {
+  "wnd_id": "198_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "199_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"set up\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"hijack\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"offers\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"push\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Munson\u2019s email exchange\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"the scammer\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"contacting\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"send\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"make the payment\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"report\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"set up\"}]"
+ },
+ {
+  "wnd_id": "199_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "265_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"phishing attacks\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"pose as\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"the \u2018CloudPhishing Fan-out Effect\u2019\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"propagate\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"sharing\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"poses as\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"lure\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"connects to\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"evasive tactic\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"removes\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"removed\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"rename\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"prompting\"}]"
+ },
+ {
+  "wnd_id": "265_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"the phishing\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"decoys\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"CloudPhishing fan-out\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"deploying\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"using\"}]"
+ },
+ {
+  "wnd_id": "296_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"the option\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying up\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransom payments\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransom demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransom amount\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware demands\"}, {\"type\": \"Attack.Ransom\","
+ },
+ {
+  "wnd_id": "297_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"a security flaw\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"that ensued\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"was found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploited\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"were exposed\"}]"
+ },
+ {
+  "wnd_id": "297_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"eradicate\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"come with\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploit\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"was exposed\"}]"
+ },
+ {
+  "wnd_id": "301_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"were expecting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"wasn't disclosed clearly\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"offer\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"have provided\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}, {\"type\": \"Attack.Ransom"
+ },
+ {
+  "wnd_id": "302_0",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "341_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"pay\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"receive payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"collect\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"sell\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"collect\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"collect\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"collect\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"collect\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"spread\"}]"
+ },
+ {
+  "wnd_id": "342_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"pay\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanding payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the payment demanded\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay\"}]"
+ },
+ {
+  "wnd_id": "342_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"mobile ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"was set at\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"Ransomware attacks\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"attacks\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"Ransomware attacks\"}]"
+ },
+ {
+  "wnd_id": "399_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"could get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"},"
+ },
+ {
+  "wnd_id": "412_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"pushing\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"spoofed\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"look like\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"open\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"click on\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"view\"}]"
+ },
+ {
+  "wnd_id": "443_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}]"
+ },
+ {
+  "wnd_id": "451_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"the disclosure\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"confirmed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"said\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"remove\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"affected\"}]"
+ },
+ {
+  "wnd_id": "453_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"released\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"affecting\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"can be exploited\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploited\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"explained\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"is exploitable\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"revealed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"push out\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has been slow to push out\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"provided\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"made the commitment\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"are patched\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"listed as not vulnerable\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"are now listed as not vulnerable\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"are now listed as not vulnerable\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"are now listed as not vulnerable\"}]"
+ },
+ {
+  "wnd_id": "510_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"exist\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has developed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"address\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"warned\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"have to call\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"receive\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"suffer from\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"identified\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"dug up\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"teased\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"were reported\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"were patched\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"reported\"}]"
+ },
+ {
+  "wnd_id": "555_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"announced\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"was fixed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"has found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"noticed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"were to exploit\"}]"
+ },
+ {
+  "wnd_id": "571_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"are exposed\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"masquerading as\"}]"
+ },
+ {
+  "wnd_id": "575_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"received\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransom payments\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransom payments\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransom payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"extort\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"attacks\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attacks\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"send\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"receive\"}]"
+ },
+ {
+  "wnd_id": "575_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"prevent\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"confirming\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"suggests\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"suggests\"}]"
+ },
+ {
+  "wnd_id": "603_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"had been hacked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"hacking\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"acted on behalf\"}]"
+ },
+ {
+  "wnd_id": "619_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"a surge\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay a ransom\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"breach\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploit\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"are not alone\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"apply\"}]"
+ },
+ {
+  "wnd_id": "642_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"launch\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"access\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"gather\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"send\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"analyze\"}]"
+ },
+ {
+  "wnd_id": "642_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "737_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"announced\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fix\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"apply\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"was initially reported\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"finding\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"disclosure\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"impacts\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"is safe\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"was fixed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"possible\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"were met\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"trick\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"installing\"}]"
+ },
+ {
+  "wnd_id": "739_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"was disguised as\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"phony login forms\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"displaying\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"a fake login screen\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"the malware is also able to intercept\"}]"
+ },
+ {
+  "wnd_id": "739_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "745_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"was hacked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"were stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}]"
+ },
+ {
+  "wnd_id": "769_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"demanding\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay ransoms\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}]"
+ },
+ {
+  "wnd_id": "769_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"the ransom demand\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay their ransoms\"}]"
+ },
+ {
+  "wnd_id": "773_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"a fake\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"compromise\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"appears to have come from\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"the ruse\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"have targeted\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"hasn't purchased\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"receive\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"claiming\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"clicking on\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"enter\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"assume control\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"scammers are just trying to scare\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"check\"}]"
+ },
+ {
+  "wnd_id": "773_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "852_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"a fake message\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"pose\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"get in the door\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"jumped right out\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"ends in\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"hasn't been authorized\"}]"
+ },
+ {
+  "wnd_id": "852_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"was pretty popular\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"a phishing\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"phish\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"their campaign\"}]"
+ },
+ {
+  "wnd_id": "863_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"compromised\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"were exposed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"had been stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"were taken\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the 2014 attacks\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the 2014 compromise\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exploited\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"accessing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exploiting\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the full extent of knowledge\"}]"
+ },
+ {
+  "wnd_id": "863_1",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"had exfiltrated\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"was effectively communicated\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exfiltration\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"were not properly investigated\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"not adequately advised\"}]"
+ },
+ {
+  "wnd_id": "891_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"have discovered\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"addressed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has also released\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"identifying\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"sharing\"}]"
+ },
+ {
+  "wnd_id": "965_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"attributing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"leaving behind\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the attack techniques were stolen from\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"misleading\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"attributing\"}]"
+ },
+ {
+  "wnd_id": "965_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "987_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"have revealed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"revealed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"published\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"say\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fix\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"reacts\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"picking up\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"push\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"workout\"}]"
+ },
+ {
+  "wnd_id": "987_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "994_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"have been removed\"}]"
+ },
+ {
+  "wnd_id": "1050_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"isn't a perfect\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"tries to trick\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"was a phishing page\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"were impressed\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"realized\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"displayed\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"are blind\"}]"
+ },
+ {
+  "wnd_id": "1050_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"got\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the keylogger's development\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"subsequent rollout\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"sent\"}]"
+ },
+ {
+  "wnd_id": "1056_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransoms\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransoms\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"collecting\"}]"
+ },
+ {
+  "wnd_id": "1056_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"pay ransoms\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying money\"}]"
+ },
+ {
+  "wnd_id": "1072_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"has been found exposed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"peruse\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"were allegedly funneled\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"included\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exposed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"falling into\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"have minimised\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"running\"}]"
+ },
+ {
+  "wnd_id": "1147_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"this week patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"was discovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"scored\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"sourced\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"included\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"tipped over\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"warned\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"anticipated\"}]"
+ },
+ {
+  "wnd_id": "1202_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"were stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"a data breach\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"was hacked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"were hacked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"which was breached\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"have been decrypted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"is easy to decrypt\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"set for this data\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"have already broken\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the data\"}]"
+ },
+ {
+  "wnd_id": "1309_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"spear phishing\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"trick\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"get infected\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"are not required to report\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"get infected\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"finds its way\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"impacted\"}]"
+ },
+ {
+  "wnd_id": "1309_1",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"breaches\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"accidentally plug in\"}]"
+ },
+ {
+  "wnd_id": "1319_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"compromised\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"data breaches\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"data breaches\"}]"
+ },
+ {
+  "wnd_id": "1327_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fix\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"phishing attacks\"}]"
+ },
+ {
+  "wnd_id": "1336_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"were stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the theft\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"data breach\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"data breach notifications\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"contain\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}]"
+ },
+ {
+  "wnd_id": "1349_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"investigated\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"not listed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"repair\"}]"
+ },
+ {
+  "wnd_id": "1350_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"were compromised\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"a ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid a ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the keylogger incident\"}]"
+ },
+ {
+  "wnd_id": "1394_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"have stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"purporting to be\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"has exposed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"also led to\"}]"
+ },
+ {
+  "wnd_id": "1452_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"a phishing attack\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploited\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"compromises\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"was uncovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"developed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found infected\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"investigating\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"identifying\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploits\"}]"
+ },
+ {
+  "wnd_id": "1475_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"a ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the cost of ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the extortion\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the cost of ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attacks\"}]"
+ },
+ {
+  "wnd_id": "1502_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"collecting\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"attack\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the DNS redirect attack\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exploited\"}]"
+ },
+ {
+  "wnd_id": "1502_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploited\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"was able to\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"harvests\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"disguised itself as\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"spoofed\"}]"
+ },
+ {
+  "wnd_id": "1502_2",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"the phishing scheme\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"malware\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"redirecting\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"harvested\"}]"
+ },
+ {
+  "wnd_id": "1512_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"have dubbed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"are claiming\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has yet been issued\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has yet to be issued\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fix\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}]"
+ },
+ {
+  "wnd_id": "1512_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "1522_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"Ransomware attacks\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"online extortion schemes\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the findings\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"Ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demand\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demand\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"a data breach\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"a ransomware attack\"}]"
+ },
+ {
+  "wnd_id": "1522_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"pay\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransom\"}]"
+ },
+ {
+  "wnd_id": "1526_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing"
+ },
+ {
+  "wnd_id": "1528_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"upgrade\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"are three command injection flaws\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploited\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"can be exploited\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"were discovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"responsibly disclosed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"has now released\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"confirmed\"}]"
+ },
+ {
+  "wnd_id": "1561_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"has been uncovered\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"pushes\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"appears to be real\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"malvertising campaign\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"plays\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"claims\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"remunerated\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"scammy behaviors\"}]"
+ },
+ {
+  "wnd_id": "1602_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"have been stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"are being circulated\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"sell\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"trade\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"give\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovered\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"deployed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"protect\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"protected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"make\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"protect\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"attributed to\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"compromised\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alerted\"}]"
+ },
+ {
+  "wnd_id": "1602_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "1626_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"a ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"sold\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"take part in\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware business\"}]"
+ },
+ {
+  "wnd_id": "1626_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attacks\"}]"
+ },
+ {
+  "wnd_id": "1705_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"a ransomnote\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment instructions\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\""
+ },
+ {
+  "wnd_id": "1705_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"RANSOM_BRAINCRYPT\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"telling the victim\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"updated\"}]"
+ },
+ {
+  "wnd_id": "1716_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"had already fixed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"were exposed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"published\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"indicated\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"addressed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"have investigated\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"are already patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"revealed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"has not\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"had told\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"learned\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"leaked\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"alleged\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"specify\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"claims\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"verified\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"seeked to totally capture\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"claimed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"alleged\"}]"
+ },
+ {
+  "wnd_id": "1718_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"published\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"had patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"announced\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"were expected\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"was tied\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"said\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"have been threatening\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"not released\"}]"
+ },
+ {
+  "wnd_id": "1760_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"payment card systems\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"breaches\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"has disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"was accessed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"siphoned\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"found\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"were affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affects\"}]"
+ },
+ {
+  "wnd_id": "1760_1",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"scouring\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"breach\"}]"
+ },
+ {
+  "wnd_id": "1801_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"claims\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"uncovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"identifies\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"alleges\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"alerted\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"had nothing to add\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"went public\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"tipped off\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"has spawned\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"decided\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"is still not being treated as\"}]"
+ },
+ {
+  "wnd_id": "1810_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"were stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"breach\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"searched for\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stored\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"breach\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"said\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"had been victim\"}]"
+ },
+ {
+  "wnd_id": "1828_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"have checked\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"identified\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"identified\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"obtained\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"uncovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"confirmed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"indicate\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"evaluated\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"can be easily replicated\"}]"
+ },
+ {
+  "wnd_id": "1830_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"pushing\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay close attention\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"send\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"display\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"have been infected\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"decrypt\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"has been infected\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"is infected\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the original extension\"}]"
+ },
+ {
+  "wnd_id": "1830_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "1872_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"was broken into\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"accessing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"claim tax rebates owed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"have been accessed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the exposure\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"gaining access\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"were compromised\"}]"
+ },
+ {
+  "wnd_id": "2019_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"a data dump\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the data dump\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"wasn't the result of a data breach\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the leak\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the data dump\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"were included in the leak\"}]"
+ },
+ {
+  "wnd_id": "2040_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"a ransomware demand\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransom demand\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid the ransom\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"is patched\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"hasn't been patched\"}]"
+ },
+ {
+  "wnd_id": "2065_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"a nasty phishing scam\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"impersonates\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"sweeping\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"this particular phish\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"impersonating\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"tricking\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"lure\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"circulating\"}]"
+ },
+ {
+  "wnd_id": "2073_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"has released\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"plugged\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"is yet to patch\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"explained\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"stemming from\"}]"
+ },
+ {
+  "wnd_id": "2073_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "2090_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"phishing attack\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"trick\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"the phishing attacks\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"phishing attacks\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"fiddle around with\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"fake Google Docs apps\"}]"
+ },
+ {
+  "wnd_id": "2090_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"plant\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"received\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"requested permission\"}]"
+ },
+ {
+  "wnd_id": "2094_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"trick\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"pose\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"the attack\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"phishing\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"ripped through\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"catch\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"claims\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"address\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"said\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"got\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"told\"}]"
+ },
+ {
+  "wnd_id": "2094_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"foreshadowing\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"mimicked\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"tricking\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"dynamite phishing campaign\"}]"
+ },
+ {
+  "wnd_id": "2119_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"a massive data dump\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the latest leak\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"plagued\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"come\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the hacks\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"had compromised\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"broadcast\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"obtained\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"hacking\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"impersonating\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"hacking attempts\"}]"
+ },
+ {
+  "wnd_id": "2119_1",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"the data dump\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"being played\"}]"
+ },
+ {
+  "wnd_id": "2144_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"first disclosed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"affects\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"has discovered\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"disable\"}]"
+ },
+ {
+  "wnd_id": "2144_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "2246_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"a 'ransomware attack'}, {\"type\": \"Attack.Ransom\", \"trigger\": \"WannaCry ransomware campaign\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the WannaCry ransomware campaign\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"received\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"was never planned\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the gain\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has been outspoken\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploiting\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"stored\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"are fully patched\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"update\"}]"
+ },
+ {
+  "wnd_id": "2246_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"WannaCry attacks\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware\"}]"
+ },
+ {
+  "wnd_id": "2288_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"a series of recent malware phishing\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"was the result of\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"the subject line\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"contained\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"sent\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"had broken in\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"gained temporary access\"}]"
+ },
+ {
+  "wnd_id": "2288_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"looks like\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"phishers\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"attacks\"}]"
+ },
+ {
+  "wnd_id": "2328_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"extort\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demand\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"threatened to release\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the demands aren\u2019t met\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"refused to pay up\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay up\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"not pay\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"get released\"}]"
+ },
+ {
+  "wnd_id": "2345_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"reveal\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"extorted\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}]"
+ },
+ {
+  "wnd_id": "2345_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "2602_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"blackmail\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"threatening\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"were stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"was first offered for sale\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"asked for\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"got a ransom request\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"have stolen\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"get at least some money\"}]"
+ },
+ {
+  "wnd_id": "2602_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "2714_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"got\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"extract\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"leak\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}]"
+ },
+ {
+  "wnd_id": "2714_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the money\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}]"
+ },
+ {
+  "wnd_id": "2761_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"are vulnerable\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fix\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patches\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"is the same one found\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"had been patched\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"were still vulnerable\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"will begin rolling out\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"will continue until\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"update\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"continue until\"}]"
+ },
+ {
+  "wnd_id": "2761_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"identified\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"released\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"had discovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"considered\"}]"
+ },
+ {
+  "wnd_id": "2769_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"come to light\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"failed to answer\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"have been confirmed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patches\"}]"
+ },
+ {
+  "wnd_id": "2779_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"extortionists\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"claimed to have stolen\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the demands\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"being demanded\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying extortionists\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"blackmail\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"a ransom\"}]"
+ },
+ {
+  "wnd_id": "2779_1",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"theft\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"being held for ransom\"}]"
+ },
+ {
+  "wnd_id": "2925_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"was later leaked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"demanding\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"was leaked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the data breach\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"is now up for sale\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"being sold\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"are not uncommon\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"selling\"}]"
+ },
+ {
+  "wnd_id": "4005_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"phishing scams\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"dupe\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"poses as\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"tries tricking\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"email phishing scams\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"pretend to provide\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"phantom order scam\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"deceitful messages\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"lure\"}]"
+ },
+ {
+  "wnd_id": "10009_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"have been exposed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the data breach\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"accessed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"breach\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"was in\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"were sent\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"had been used\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stored\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the breach\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"had been used\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stored\"}]"
+ },
+ {
+  "wnd_id": "10012_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"was demanded\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanded\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovered\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the demand\"}]"
+ },
+ {
+  "wnd_id": "10017_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"paid\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"a hack\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"was exposed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the breach\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"got out\"}]"
+ },
+ {
+  "wnd_id": "10024_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"a phishing email\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"responding to the phishing email\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"the phishing email\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Phishing\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"W-2 phishing attacks\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"these phishing scams\"}]"
+ },
+ {
+  "wnd_id": "10027_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"a phishing scam\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"the institution was defrauded\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"was the victim\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"compounded by\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"were the victim\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"posed as\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"fraudled\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"confirmed\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"posed as\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"said\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"change\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"confident\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"fraud\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"said\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"change\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"confirming\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"going on\"}]"
+ },
+ {
+  "wnd_id": "10028_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"a ransomware infection\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demands a fee\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"being spread\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"make money\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"was defeated\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"get data back\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"restore\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"have not been specifically targeted\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"made money\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"removal instructions\"}]"
+ },
+ {
+  "wnd_id": "10039_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"patches\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"said\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"abused\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"was contained\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"the attack\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"registered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"launched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"claimed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"believed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"regaining control\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"clearing\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"hit\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"update\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"can clear\"}]"
+ },
+ {
+  "wnd_id": "10045_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"announced\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"were kept online\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"get\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"have used\"}]"
+ },
+ {
+  "wnd_id": "10066_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"a malware phishing attack\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the data breach\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"obtain\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"was accessed\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"sending out\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"harboring malware\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"read\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"expecting\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"forward\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"request\"}]"
+ },
+ {
+  "wnd_id": "10072_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"the data breach\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"had been downloaded\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exfiltrating\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"were stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"the data breach\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"was affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stand out\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected\"}, {\"type\": \"Attack"
+ },
+ {
+  "wnd_id": "10072_1",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"affect\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"have also been reported\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"credit card numbers\"}]"
+ },
+ {
+  "wnd_id": "10073_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"attempting\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"received\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"claiming to be\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"forwarding\"}]"
+ },
+ {
+  "wnd_id": "10076_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"the ransom payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"threaten\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"being offered\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"countdown to 0\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"delete\"}]"
+ },
+ {
+  "wnd_id": "10076_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"a ransom payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"queries\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"has been made\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"decrypt\"}]"
+ },
+ {
+  "wnd_id": "10078_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"a new ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"this ransomware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"crack it\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"send\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"communicate with\"}]"
+ },
+ {
+  "wnd_id": "10078_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"the payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"crypto-ransomware\"}]"
+ },
+ {
+  "wnd_id": "10087_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"a year earlier\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the price\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware industry\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay up\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying off\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying off\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid off\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying"
+ },
+ {
+  "wnd_id": "10087_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10088_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"a global ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"has affected\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the assailants\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying the digital fees\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"had paid the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"have paid the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type"
+ },
+ {
+  "wnd_id": "10088_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"paid\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the current numbers\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the digital attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"cost\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransom fees\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanding payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"send\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanding payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware cases\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanding payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger"
+ },
+ {
+  "wnd_id": "10097_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"a ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"was stolen\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"a ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"going in\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}]"
+ },
+ {
+  "wnd_id": "10127_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"have been exposed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"displaying\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"lure\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"display\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"download\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"display\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"pretended to be\"}]"
+ },
+ {
+  "wnd_id": "10127_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10130_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"email phishing\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"trick\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"click on infected web links\"}]"
+ },
+ {
+  "wnd_id": "10130_1",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"information-stealing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"found\"}]"
+ },
+ {
+  "wnd_id": "10142_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovered\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"update\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"install\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"provided\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"said\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"was patched\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"were applied\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"acted faster\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"have patched\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"should have patched\"}]"
+ },
+ {
+  "wnd_id": "10142_1",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"breach\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"failed to protect\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"revealed\"}]"
+ },
+ {
+  "wnd_id": "10145_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"announced\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has not yet been exploited\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"unpatched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"say\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"have been working\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"create\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"released\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"apply\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"installing\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"set\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"applied\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"prevent\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"falling back\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"prevent\"}]"
+ },
+ {
+  "wnd_id": "10145_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10150_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"revealed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has released\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"address\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"have discovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"revealed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"said\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"explained\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"described\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"enabled\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"obtain\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"calculating\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"calculate\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"compromise\"}]"
+ },
+ {
+  "wnd_id": "10150_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"questioning\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"banning\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"raises concerns\"}]"
+ },
+ {
+  "wnd_id": "10152_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"submit\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patch\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"goes by\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"said\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"explains\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"confirmed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"has confirmed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"confirm\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"have confirmed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"work\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"verified\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"works\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"later modified\"}]"
+ },
+ {
+  "wnd_id": "10153_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"released\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"was discovered\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"deployed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"were deployed\"}]"
+ },
+ {
+  "wnd_id": "10156_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"has revealed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovered\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"a fix available\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"confirmed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"affected\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"adopted\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"are highly sought-after\"}]"
+ },
+ {
+  "wnd_id": "10167_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"hurried out\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exist\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"out unscheduled patches\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"impact\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixes\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"said\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"update\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"need to apply\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"release\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"released\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"are not available\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"apply\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has historically not been\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"resolve\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"resolves\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"release\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"needed to release\"}]"
+ },
+ {
+  "wnd_id": "10178_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"has patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"have been issued\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"are affected\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"developed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"update\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"receive\"}]"
+ },
+ {
+  "wnd_id": "10178_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"have been credited\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"unpatched\"}]"
+ },
+ {
+  "wnd_id": "10190_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"the disclosure\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"revealed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fully-patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploited\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"is described\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"has been awarded\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"has since been deleted\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"acknowledged\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"decides to issue\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"update\"}]"
+ },
+ {
+  "wnd_id": "10196_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"fix\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"releases\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"planned\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"update\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"applies\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"was approved\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"the update\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"applys\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"were originally manufactured\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"acquiring\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has been working\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patching\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"made public\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"reduce\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"prevent\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"complete\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patches\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"are merely a continuation\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"last year's\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"said\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"upgrade\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"is part of\"}]"
+ },
+ {
+  "wnd_id": "10209_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"released\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"addressing\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exist}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"affected\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"received\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"only patched\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"hadn't\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"addressed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"have fixed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"addressed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"addressed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"addressed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"have fixed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"addressed\"}]"
+ },
+ {
+  "wnd_id": "10209_1",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"received\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"receive\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"should make sure to upgrade\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"the patched versions\"}]"
+ },
+ {
+  "wnd_id": "10210_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"has released\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"addresses\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"are considered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"impact\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"get\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixes\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"were the target\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"see\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"can be remotely targeted\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"would not require\"}]"
+ },
+ {
+  "wnd_id": "10210_1",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"get\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"write-up\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"affects\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"does not affect\"}]"
+ },
+ {
+  "wnd_id": "10215_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"patches\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"has released\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"affects\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"has released\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"is exposed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"detected\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"accessible\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"said\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"published\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"to patch\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploit\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"turned up\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}]"
+ },
+ {
+  "wnd_id": "10215_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploit\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"were given\"}]"
+ },
+ {
+  "wnd_id": "10235_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"fall for\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"a new scam\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"the scam\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"launches\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"displaying\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"launched\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"click on\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"phishing campaign\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"threat campaigns\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"originate from\"}]"
+ },
+ {
+  "wnd_id": "10235_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"get\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"look just like\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"schemes\"}]"
+ },
+ {
+  "wnd_id": "10242_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"lure\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"tempting deals\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"entice\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Phishing emails\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"target\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"re-selling\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"fake websites\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"click on links\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"are also on the rise\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Phishing emails\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"fall victim\"}]"
+ },
+ {
+  "wnd_id": "10242_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"claiming to be\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"steal\"}]"
+ },
+ {
+  "wnd_id": "10251_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"extort\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanding payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the site demanded\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanding ransomware payments\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"make payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"made out\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"a ransom payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"get paid\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"a ransom payment\"}]"
+ },
+ {
+  "wnd_id": "10252_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"were leaked\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"holding files hostage\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"costing\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransom payments\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attacks\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demand\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\""
+ },
+ {
+  "wnd_id": "10253_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"view\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"modify\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"performing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"decrypt\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"view\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"perform\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"take over\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fix\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"have been outlined\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"presented\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"contained\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploited\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"are now secure\"}]"
+ },
+ {
+  "wnd_id": "10253_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10261_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"resolved\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patch update\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"were squashed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"were disclosed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"issued\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"have been patched\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has been resolved\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"update\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"tackled\"}]"
+ },
+ {
+  "wnd_id": "10261_1",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"resolved\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"being actively exploited\"}]"
+ },
+ {
+  "wnd_id": "10262_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"has released\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixes\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"addresses\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has released\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"notes\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixes\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixes\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"assured\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"exploitation\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"abuse\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"includes\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"improves\"}]"
+ },
+ {
+  "wnd_id": "10267_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"update\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"was discovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exists\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"were released\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"provided\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has not identified\"}]"
+ },
+ {
+  "wnd_id": "10274_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"released\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"receive\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploited\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"publish\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"update\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"are generally available\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"received\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"impacts\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"affecting\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"addressed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"patched\"}]"
+ },
+ {
+  "wnd_id": "10277_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"was discovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"found\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"addressing\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fix\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"have not mentioned\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fix\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"upgrade\"}]"
+ },
+ {
+  "wnd_id": "10279_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"have been exposed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"been patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"are being heavily marketed\"}]"
+ },
+ {
+  "wnd_id": "10280_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"released\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixing\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"rated\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"are patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"being the cause\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"addressed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"were fixed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"got\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"were patched\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"apply\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"have been removed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fix\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"applied\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"putting\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"remove\"}]"
+ },
+ {
+  "wnd_id": "10280_1",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixing\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"implement\"}]"
+ },
+ {
+  "wnd_id": "10286_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"affecting\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"have been rated\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"available\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"are part of\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"scheduled\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"were among\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"plugged\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"known to have been used\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"is known\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"include\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"affects\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"affects\"}]"
+ },
+ {
+  "wnd_id": "10286_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10295_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"has resolved\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"released\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"detailing\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"earnings\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"described as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"has been caused\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"is present\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"emerged\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"are vulnerable\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"affect\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"are affected\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploit\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"are affected\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"affects\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"impacts\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"have been issued\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"indicate\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"are being exploited\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"being exploited\"}]"
+ },
+ {
+  "wnd_id": "10295_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"revealed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"now-patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"affecting\"}]"
+ },
+ {
+  "wnd_id": "10300_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"pretending to be\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"lures\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"saying\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"are receiving\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"the same\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"say\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"receive\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"have said\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"directs\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"receive\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"a similar email message\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"clicking\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"submitting\"}]"
+ },
+ {
+  "wnd_id": "10300_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10311_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"tricks\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"gain access\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"spoofing\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"lure\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"deceives\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"tells\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"contains\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"claim\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"directly steals\"}]"
+ },
+ {
+  "wnd_id": "10311_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"trick\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"link-baiting\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"phishing attacks\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"dupe\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"exploiting\"}]"
+ },
+ {
+  "wnd_id": "10314_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware cyber attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanded\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom"
+ },
+ {
+  "wnd_id": "10314_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demand ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanded ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the Atlanta attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demand\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"was paid\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"its ransom\"}]"
+ },
+ {
+  "wnd_id": "10314_2",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"the ransom website\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"get there\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"had uploaded\"}]"
+ },
+ {
+  "wnd_id": "10317_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"a ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"has gained unauthorised access\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"have demanded compensation\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanding\"}]"
+ },
+ {
+  "wnd_id": "10319_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"a ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demand the victim pay up\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the hackers are demanding\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the"
+ },
+ {
+  "wnd_id": "10330_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"provide\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has released\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"said\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"was released\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"plugged\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"were more likely be exploited\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"releases\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixes\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"can be downloaded\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"confirmed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"does fix\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"applies\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"pulls\"}]"
+ },
+ {
+  "wnd_id": "10334_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"a phishing campaign\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"pose as\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"lure\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Phishing\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Angler phishing campaign\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"social media phishing attack\"}]"
+ },
+ {
+  "wnd_id": "10346_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"a sophisticated ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"wasn't compromised\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanding payment\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"payment\"}]"
+ },
+ {
+  "wnd_id": "10354_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"have discovered\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exist\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"have disclosed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"revealed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"state\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"are vulnerable\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"compiled\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has patched\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"has fixed\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"will also supposedly release\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"release\"}]"
+ },
+ {
+  "wnd_id": "10355_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"have been patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"describes\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"includes\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"highlighted\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"unpatched\"}]"
+ },
+ {
+  "wnd_id": "10355_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10364_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"a ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the school which is being held to ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanding US$5000\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\":"
+ },
+ {
+  "wnd_id": "10364_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"pay ransoms\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"upgrade\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"had blocked\"}]"
+ },
+ {
+  "wnd_id": "10366_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"the ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"extort\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paid\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"paying\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"pay the ransom\"}, {\"type"
+ },
+ {
+  "wnd_id": "10366_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"a ransomware attack\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"was apparently paid\"}]"
+ },
+ {
+  "wnd_id": "10378_0",
+  "raw": "[{\"type\": \"Patch.Vulnerability\", \"trigger\": \"has released\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"affects\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"was found\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"have also been released\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"been released\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"feature mitigations\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"resolved\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"upgrading\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixing\"}]"
+ },
+ {
+  "wnd_id": "10384_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"tricking\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"being sent out\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"the deluge of messages\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"claims to be\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"are sent\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"claiming\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"appears to be targeting\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"sending\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"is sent\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"addresses\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"send\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"click\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"accept\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"click\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"enter\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"handing\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"exploiting\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"expecting\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"take action\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"divulging\"}]"
+ },
+ {
+  "wnd_id": "10384_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"are likely to\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"claiming to be\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"harvest\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"attempt to infect\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"send\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"receive\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"claiming to be\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"report\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"spot\"}]"
+ }
+]

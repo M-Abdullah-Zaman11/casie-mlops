@@ -1,0 +1,874 @@
+[
+ {
+  "wnd_id": "29_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"broke into\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploited\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"updated\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"hacked\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomed\"}]"
+ },
+ {
+  "wnd_id": "59_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"CVE-2015-1641\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"CVE-2015-1641\"}]"
+ },
+ {
+  "wnd_id": "59_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"MM Core backdoor\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"MM Core JPEG\"}]"
+ },
+ {
+  "wnd_id": "61_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"hijacked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"wiped out\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stored copies\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerable, non-password-protected MongoDB databases\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"admin\"}]"
+ },
+ {
+  "wnd_id": "61_1",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomnote\"}]"
+ },
+ {
+  "wnd_id": "63_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerable devices\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"cybersecurity\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"DDoS attacks\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"supply chain\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"cybercriminals\"}]"
+ },
+ {
+  "wnd_id": "70_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"pretend to be from the Department of Education\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"attacks\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fix or update for a vulnerability is released or applied\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"phone call\"}]"
+ },
+ {
+  "wnd_id": "81_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"hacked\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"attack\"}]"
+ },
+ {
+  "wnd_id": "134_0",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "157_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"JavaScript\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Tails\"}]"
+ },
+ {
+  "wnd_id": "198_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"spear-phishing\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"EyePyramid\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"EyePyramid\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"EyePyramid\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"EyePyramid\"}]"
+ },
+ {
+  "wnd_id": "198_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "199_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"hijack\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"scammers\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"A-to-z guarantee\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"payment\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"order confirmation\"}]"
+ },
+ {
+  "wnd_id": "199_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "265_0",
+  "raw": "[\n  {\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"},\n  {\"type\": \"Discover.Vulnerability\", \"trigger\": \"allows\"},\n  {\"type\": \"Patch.Vulnerability\", \"trigger\": \"prompt\"}\n]"
+ },
+ {
+  "wnd_id": "265_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"PDF reader's Trust Manager\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"default allow\"}]"
+ },
+ {
+  "wnd_id": "296_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"Satan\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"ransomware\"}]"
+ },
+ {
+  "wnd_id": "297_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"security flaw\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patches\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"iMessage encryption protocol\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"raw encryption stream\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"ciphertext\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"substitution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"attachment messages\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"ECDSA signature\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Message Authentication Code (MAC)\"}]"
+ },
+ {
+  "wnd_id": "297_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "301_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"encrypted\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"security problem with your PC\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"decryption tool that will decrypt all your files\"}]"
+ },
+ {
+  "wnd_id": "302_0",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "341_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"Charger\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"EnergyRescue\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"energyrescue\"}]"
+ },
+ {
+  "wnd_id": "342_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"infected app\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"remotely accessed\"}]"
+ },
+ {
+  "wnd_id": "342_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"security experts\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Google\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"DataLust\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"pornography apps\"}]"
+ },
+ {
+  "wnd_id": "399_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"hackers\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Obama administration\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"network\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"schedule\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"staff member's emails\"}]"
+ },
+ {
+  "wnd_id": "412_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"social engineering attacks\"}]"
+ },
+ {
+  "wnd_id": "443_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"pose as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"EyePyramid\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"EyePyramid\"}]"
+ },
+ {
+  "wnd_id": "451_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"bug\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"yank from Debian\"}]"
+ },
+ {
+  "wnd_id": "453_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"authentication bypass flaw\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"password recovery\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fix for a small subset of vulnerable routers\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Poc attack code\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}]"
+ },
+ {
+  "wnd_id": "510_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exposed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"passwords\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"path traversal attack\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"new user session\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"clear text\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"disclosed\"}, {\"type\": \"Attack.Databreach\", \"trigger\":"
+ },
+ {
+  "wnd_id": "555_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"cross-site scripting vulnerability\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"suspicious (real) steam profile links\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"account take overs\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"the bug was fixed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exploit could have wreaked havoc for thousands of people\"}]"
+ },
+ {
+  "wnd_id": "571_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"VPN\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"flaws\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"masquerading as\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"malware\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"malicious activity\"}]"
+ },
+ {
+  "wnd_id": "575_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"cryptocurrencies\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Cryptocurrencies\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"sensitive data\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"air conditioning systems\"}]"
+ },
+ {
+  "wnd_id": "575_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"high profits\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"prevent\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"global inequality\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"contractually guarantee\"}}"
+ },
+ {
+  "wnd_id": "603_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"hacked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"attacks carried on for more than four months\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"were believed to have been behind it\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"security had been stepped up\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"classified information\"}]"
+ },
+ {
+  "wnd_id": "619_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"DDoS attacks\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Shellshock\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransom\"}]"
+ },
+ {
+  "wnd_id": "642_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"Mirai code\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Mirai code\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"record-setting 12.2-day DDoS attack\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Smart Dust\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"unsecured devices\"}]"
+ },
+ {
+  "wnd_id": "642_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "737_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"privilege elevation vulnerability\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"latest update\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary file upload\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"install a malicious theme\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"execute once installed\"}]"
+ },
+ {
+  "wnd_id": "739_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"Trojan.Android/Spy.Banker.HU\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Trojan.Android/Spy.Banker.HU\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"Lock the screen\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"Send them to the server\"}]"
+ },
+ {
+  "wnd_id": "739_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "745_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerable\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"SSL certificate is already expired\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stolen user accounts\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Gmail accounts\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Yahoo accounts\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Outlook accounts\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Hotmail accounts\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"personal details\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"registered user\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"password hashed with bcrypt, Blowfish\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"forum was hacked in January 2017\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"40,521 Gmail accounts\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"3,261 Yahoo accounts\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"2,760 Outlook accounts\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"2,760 Hotmail accounts\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"airsoft gi\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"unsecure\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"inactive\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"SQL injection attack\"}]"
+ },
+ {
+  "wnd_id": "769_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"Filecoder.E\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"C&C; server\"}]"
+ },
+ {
+  "wnd_id": "769_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"VenusLocker\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fully encrypted files\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware gangs'\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"customer service portals\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"ransomware gangs'\"}]"
+ },
+ {
+  "wnd_id": "773_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovered\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exposed\"}]"
+ },
+ {
+  "wnd_id": "773_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "852_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"pose\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"SPF\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"SPF\"}]"
+ },
+ {
+  "wnd_id": "852_1",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"databreach\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"pose\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerability\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patch\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransom\"}]"
+ },
+ {
+  "wnd_id": "863_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"compromised\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploited\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"remedial actions\"}]"
+ },
+ {
+  "wnd_id": "863_1",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"exfiltrated\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"information security team\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"relevant legal team\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Independent Committee\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"Company\"}]"
+ },
+ {
+  "wnd_id": "891_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"code execution vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"IPS signatures\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"threat prevention subscription\"}]"
+ },
+ {
+  "wnd_id": "965_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"left behind\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"leaving behind the fingerprints\"}]"
+ },
+ {
+  "wnd_id": "965_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "987_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerable\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fix\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"responsible disclosure\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanded\"}]"
+ },
+ {
+  "wnd_id": "987_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "994_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"abovementioned cyber-attack\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Tor-based hidden services\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Freedom Hosting II\"}]"
+ },
+ {
+  "wnd_id": "1050_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"Discovered\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"security researchers\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Betaling - Google Chrome.exe\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"AOL email address\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"whatsapp.hack@aol.com\"}]"
+ },
+ {
+  "wnd_id": "1050_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"recent logs\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Betaling's PDB file\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"ankit******@speedpost.net\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"AOL account\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"stealer\"}]"
+ },
+ {
+  "wnd_id": "1056_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"attacks\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixes\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"bogus emails\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"business files\"}]"
+ },
+ {
+  "wnd_id": "1056_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patching\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransom\"}]"
+ },
+ {
+  "wnd_id": "1072_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"exposed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"security lapse\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"up-to-date anti-virus\"}]"
+ },
+ {
+  "wnd_id": "1147_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"highly critical\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exploited\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"delete\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"create\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alter\"}, {\"type\": \"Attack.Databreach\", \"trigger\":"
+ },
+ {
+  "wnd_id": "1202_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"broke\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanded\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}]"
+ },
+ {
+  "wnd_id": "1309_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"Sinowal\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Sinowal\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"spear phishing\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"malware infecting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"malware spreading\"}}"
+ },
+ {
+  "wnd_id": "1309_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"VirusTotal data\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"security protocols\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"infected USB drives\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"corporate computers outfitted with antivirus alert systems\"}]"
+ },
+ {
+  "wnd_id": "1319_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerable\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixes\"}]"
+ },
+ {
+  "wnd_id": "1327_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixes\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"phishing\"}]"
+ },
+ {
+  "wnd_id": "1336_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"received\"}]"
+ },
+ {
+  "wnd_id": "1349_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"security flaws\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"repair the security flaws\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"alert users\"}]"
+ },
+ {
+  "wnd_id": "1350_0",
+  "raw": "[{\"type\": \"Attack.Keylogger\", \"trigger\": \"USB keyloggers\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransom\"}}"
+ },
+ {
+  "wnd_id": "1394_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"phishing\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"malware\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}]"
+ },
+ {
+  "wnd_id": "1452_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploits\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"exploited\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"phishing\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}]"
+ },
+ {
+  "wnd_id": "1475_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"ransomware\"}]"
+ },
+ {
+  "wnd_id": "1502_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"DNS attack\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"DNS registration\"}]"
+ },
+ {
+  "wnd_id": "1502_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"Let's Encrypt\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Let's Encrypt\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"bank's account at Registro.br\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Brazilian banks as well as eight others\"}]"
+ },
+ {
+  "wnd_id": "1502_2",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"Brazilian\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"registry lock\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"account details\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"ATM and point-of-sale transactions\"}]"
+ },
+ {
+  "wnd_id": "1512_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovered\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patches\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected devices\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"vulnerable devices\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected DVRs\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected CCTV equipment\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected office\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected store\"}]"
+ },
+ {
+  "wnd_id": "1512_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "1522_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"Ransomware\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"data breaches\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Phishing\"}]"
+ },
+ {
+  "wnd_id": "1522_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"vast number\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"solution\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransom\"}}"
+ },
+ {
+  "wnd_id": "1526_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovered\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"steal\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"spy\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"credentials\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"documents\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"call recordings\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"contact information\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"other important documents\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"passwords\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"credit card details\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"bank account numbers\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"social security numbers\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"personal identification numbers\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"financial information\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"medical records\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"health insurance information\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"tax information\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"passport information\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"driver's license information\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"vehicle registration information\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"home addresses\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"phone numbers\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"email addresses\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"IP addresses\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"MAC addresses\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"geolocation data\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"biometric data\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"voiceprints\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"fingerprint images\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"facial recognition data\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"DNA samples\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"fingerprints\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"retinal scans\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"iris scans\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"heart rate measurements\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"respiratory rates\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"temperature readings\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"blood pressure readings\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"electrocardiogram readings\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"ultrasound imaging\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"X-ray imaging\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"MRI scans\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"CT scans\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"anatomical structures\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"organ function\"}, {\"type\": \"Attack.Datab"
+ },
+ {
+  "wnd_id": "1528_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"command injection\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"read, modify or remove content\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Sintonen\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"install the firmware update version 4.2.4 build 20170313\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"try to use them\"}]"
+ },
+ {
+  "wnd_id": "1561_0",
+  "raw": "[{\"type\": \"Attack.Scareware\", \"trigger\": \"scareware\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"malvertising campaign\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fine details\"}]"
+ },
+ {
+  "wnd_id": "1602_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"credentials\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"dark web\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"alerted\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"scam\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"\"}]"
+ },
+ {
+  "wnd_id": "1602_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "1626_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"Philadelphia\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"spear-phishing\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"unsophisticated ransomware kit\"}]"
+ },
+ {
+  "wnd_id": "1626_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"RaaS platforms\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"smaller ransomware operators\"}]"
+ },
+ {
+  "wnd_id": "1705_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"traditionally\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"threat actors\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"targeting\"},"
+ },
+ {
+  "wnd_id": "1705_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"BrainCrypt\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"RANSOM_BRAINCRYPT\"}]"
+ },
+ {
+  "wnd_id": "1716_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploits\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patch\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"broke confidentiality\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"broke integrity\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"broke availability\"}]"
+ },
+ {
+  "wnd_id": "1718_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploit\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"published\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"NSA\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"threat\"}]"
+ },
+ {
+  "wnd_id": "1760_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"breached\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"malware\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"eradicated\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"possession\"}]"
+ },
+ {
+  "wnd_id": "1760_1",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"breach\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"breach\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"encryption\"}]"
+ },
+ {
+  "wnd_id": "1801_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"security flaw\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"treated as a security vulnerability\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"crafting a fetch request\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"identify someone by their username\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"identify netizens by crafting a fetch request\"}]"
+ },
+ {
+  "wnd_id": "1810_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"customer payment card data\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"Hypothetical\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"malware\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Hotel Indigo\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Candlewood Suites\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Staybridge Suites\"}]"
+ },
+ {
+  "wnd_id": "1828_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerable\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"CVE\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exploited\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}]"
+ },
+ {
+  "wnd_id": "1830_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"Payment Receipt\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"Locky\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Locky\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"Locky\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Shadow Volume Copies\"}]"
+ },
+ {
+  "wnd_id": "1830_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"hosted\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"hosted\"}]"
+ },
+ {
+  "wnd_id": "1872_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"W-2 paperwork\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"intrusion\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"disabled access\"}]"
+ },
+ {
+  "wnd_id": "2019_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"slander, blocking and DDOS\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"rapid growth\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"expired\"}]"
+ },
+ {
+  "wnd_id": "2040_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"IoT\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patching\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"databases\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"phishing\"}]"
+ },
+ {
+  "wnd_id": "2065_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"impersonates\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"Google Docs scams\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"security technology vendors\"}]"
+ },
+ {
+  "wnd_id": "2073_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovered\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exposed\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}]"
+ },
+ {
+  "wnd_id": "2073_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}]"
+ },
+ {
+  "wnd_id": "2090_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"phishing\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"registered\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"resetting\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"profile image\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"fake Google Docs app\"}]"
+ },
+ {
+  "wnd_id": "2090_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"fake Google Docs app\"}]"
+ },
+ {
+  "wnd_id": "2094_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerability\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"deploying\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"gave up\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"gave access\"}]"
+ },
+ {
+  "wnd_id": "2094_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"mimicked\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"similar technique\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"disabled quickly\"}]"
+ },
+ {
+  "wnd_id": "2119_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"hacking\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"impersonating\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"failed\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"massive data dump\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"emails\"}]"
+ },
+ {
+  "wnd_id": "2119_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "2144_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"security vulnerability\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"disable it now\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"submit a blank password field\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"install persistent malware\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"read and modify any data\"}]"
+ },
+ {
+  "wnd_id": "2144_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "2246_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploit\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exposed\"}]"
+ },
+ {
+  "wnd_id": "2246_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"WannaCry\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"kill-switches\"}]"
+ },
+ {
+  "wnd_id": "2288_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"gained temporary access\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"sent from a malicious third-party\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"a separate, non-core system\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"confirmed that a malicious third party had gained temporary access\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"subject line reads, Completed: docusign.com \u2013 Wire Transfer Instructions for recipient-name Document Ready for Signature.\"}]"
+ },
+ {
+  "wnd_id": "2288_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"customer email list\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"nefarious use\"}]"
+ },
+ {
+  "wnd_id": "2328_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"extort\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"security compromised\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"refuse to pay\"}]"
+ },
+ {
+  "wnd_id": "2345_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploits the same Microsoft vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"installing the Adylkuzz currency \\\"miner\\\"\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"manufacture digital currency\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"generate a newer form of digital cash called Monero\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"pursued by North Korea-linked hacker groups\"}]"
+ },
+ {
+  "wnd_id": "2345_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "2602_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"threatened to publish\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"called themselves 'Tsar Team'\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"asked the affected patients to notify the police\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"offered to delete the sensitive data\"}]"
+ },
+ {
+  "wnd_id": "2602_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "2714_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"unprotected online database\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"censoring links and infohashes of the torrent\"}]"
+ },
+ {
+  "wnd_id": "2714_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"paid ransom\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"show\"}]"
+ },
+ {
+  "wnd_id": "2761_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"exploit\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patch\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"vulnerable\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"abuse\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"swap in\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"initramfs\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"physical address\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"known physical address\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"SCRATCH_ADDR\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"malicious\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"tampered\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"root privileges\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"owner\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"load\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"device\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"authorized USB fastboot access\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"unauthorized USB fastboot access\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"secure/verified boot mechanism\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"execute\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"local malicious application\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger"
+ },
+ {
+  "wnd_id": "2761_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"high-severity vulnerability\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Google released the patch\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"bypass it on Nexus 6\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"hidden USB interfaces\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"CVE-2016-10277\"}]"
+ },
+ {
+  "wnd_id": "2769_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"F-Secure published\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"firmware\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"DDoS\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"malicious activity\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"persistent remote access malware\"}]"
+ },
+ {
+  "wnd_id": "2779_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"threatened to release\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"threatened to release\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"leaked\"}]"
+ },
+ {
+  "wnd_id": "2779_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"threatened\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"medical records\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"insurance\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"social security numbers\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"payment information\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"photographs\"}]"
+ },
+ {
+  "wnd_id": "2925_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stolen data\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"major data breaches\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"acknowledged may have been accurate\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"sold on the dark web\"}]"
+ },
+ {
+  "wnd_id": "4005_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"phishing\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patches\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"databases\"}]"
+ },
+ {
+  "wnd_id": "10009_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"data breach\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"breach\"}]"
+ },
+ {
+  "wnd_id": "10012_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"computer virus\"}]"
+ },
+ {
+  "wnd_id": "10017_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"exposed\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransom\"}]"
+ },
+ {
+  "wnd_id": "10024_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"responding to\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"discovery\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"hiring a third-party computer forensic firm\"}]"
+ },
+ {
+  "wnd_id": "10027_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"fraudulent emails\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"secondary and tertiary level of approval before this goes on\"}]"
+ },
+ {
+  "wnd_id": "10028_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"malware\"}]"
+ },
+ {
+  "wnd_id": "10039_0",
+  "raw": "[\"Discover.Vulnerability\",\"Patch.Vulnerability\"]"
+ },
+ {
+  "wnd_id": "10045_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"stolen\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerability\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"MD5 algorithm\"}]"
+ },
+ {
+  "wnd_id": "10066_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"email\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"breach\"}]"
+ },
+ {
+  "wnd_id": "10072_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"Intercontinental Hotels Group data breach\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"malware\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"OHG Secure Payment Solution\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"installing the OHG Secure Payment Solution\"}]"
+ },
+ {
+  "wnd_id": "10072_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"POS malware\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"credit and debit cards\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"hotel guests\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"IHG hotels\"}]"
+ },
+ {
+  "wnd_id": "10073_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"View Your Order\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"Apple ID log in details\"}]"
+ },
+ {
+  "wnd_id": "10076_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"Jigsaw Ransomware\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"Jigsaw Ransomware\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"MalwareHunterTeam\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"files\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"files\"}]"
+ },
+ {
+  "wnd_id": "10076_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"assigned bitcoin address\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"payment amount\"}]"
+ },
+ {
+  "wnd_id": "10078_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"written in Swift\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"not signed with a developer certificate issued by Apple\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"calls itself \\\"Patcher\\\"\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"encryption key\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"fake cracking tool\"}]"
+ },
+ {
+  "wnd_id": "10078_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"arc4random_uniform\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"arc4random_uniform\"}]"
+ },
+ {
+  "wnd_id": "10087_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomed\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"highly sophisticated pricing techniques\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixes or updates for a vulnerability\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Muni getting hit\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Washington D.C.\u2019s police department being breached just before inauguration\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Los Angeles college paying a $28,000 ransom\"}]"
+ },
+ {
+  "wnd_id": "10087_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10088_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"global ransomware attack\"}]"
+ },
+ {
+  "wnd_id": "10088_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"digital attack\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"bitcoin\"}]"
+ },
+ {
+  "wnd_id": "10097_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"virus created from a downloadable email attachment\"}]"
+ },
+ {
+  "wnd_id": "10127_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"Ad-displaying downloaders\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"malicious applications\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"redirects users to scam websites\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"display all kinds of obtrusive content\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"lure thousands of users\"}}"
+ },
+ {
+  "wnd_id": "10127_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"trojanized version\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"deactivate device administrator rights\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"device administrators\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"uninstall the apps\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"victims can just uninstall the app\"}]"
+ },
+ {
+  "wnd_id": "10130_0",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"hacked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"wiped\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"targeted"
+ },
+ {
+  "wnd_id": "10130_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"files\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"information-stealing documents\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Microsoft Word files\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Saudi government\"}]"
+ },
+ {
+  "wnd_id": "10142_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"Apache Struts CVE-2017-5638\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Apache Struts CVE-2017-5638\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"credit-card data of 209,000\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"143 million consumers\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}]"
+ },
+ {
+  "wnd_id": "10142_1",
+  "raw": "[{\"type\": \"Attack.Databreach\", \"trigger\": \"breach\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"failed to protect customers\"}]"
+ },
+ {
+  "wnd_id": "10145_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"CVE-2018-0886\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"install the update on all eligible client and server operating systems\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"preempt say they discovered and disclosed this vulnerability to microsoft last august\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"an attacker who successfully exploits this bug could use it to gain a foothold from which to pivot and escalate\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"an attacker with an admin account has all the aces\"}]"
+ },
+ {
+  "wnd_id": "10145_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10150_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"CVE-2018-3655\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"JTAG debugger\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Intel-SA-00125\"}]"
+ },
+ {
+  "wnd_id": "10150_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerability\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"questioning\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"banning\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"ME\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"services it enables\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Librem notebooks\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Google\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"security flaws\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"consumers\"}]"
+ },
+ {
+  "wnd_id": "10152_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerability\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patch\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alpc bug as 0day\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"public exploit code works on 64-bit Windows 10 and Windows Server 2016 systems\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"proof of concept code\"}}"
+ },
+ {
+  "wnd_id": "10153_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"memory safety bug\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"CVE-2018-12376\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"CVE-2018-12377\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"CVE-2018-12378\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"CVE-2018-12375\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"out-of-bounds write flaw\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"proxy bypass glitch\"}]"
+ },
+ {
+  "wnd_id": "10156_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"Ghostscript\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"malformed PostScript, PDF, EPS, or XPS file\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"disable PS, EPS, PDF and XPS coders in [ImageMagick's] policy.xml\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"steal funds\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"false flags\"}]"
+ },
+ {
+  "wnd_id": "10167_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"critical remote code execution flaws\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patches\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exploit\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"arbitrary code execution\"}]"
+ },
+ {
+  "wnd_id": "10178_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"security flaws\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patches\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"spear phishing campaign\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"crafted, malicious file\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"exploit\"}]"
+ },
+ {
+  "wnd_id": "10178_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"zero-day vulnerability\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"unpatched\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exploited\"}]"
+ },
+ {
+  "wnd_id": "10190_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"zero-day\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"alpc bug\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"f**k all of this shit\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"local users to obtain system privileges\"}}"
+ },
+ {
+  "wnd_id": "10196_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"defibrillator issues\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"firmware update\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"patient deaths\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"\"}]"
+ },
+ {
+  "wnd_id": "10209_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"out-of-bounds read\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Adobe Patch Tuesday November updates\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"information disclosure\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"Out-of-bounds read\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"CVE-2018-15980\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"CVE-2018-15979\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"CVE-2018-15978\"}]"
+ },
+ {
+  "wnd_id": "10209_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Discover.Vulnerability"
+ },
+ {
+  "wnd_id": "10210_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patches\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exploits\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"remote\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exploit\"}]"
+ },
+ {
+  "wnd_id": "10210_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"CVE-2018-10933\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"log in without a password or other credential\"}]"
+ },
+ {
+  "wnd_id": "10215_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"Smart Install\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"CVE-2018-0171\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Crafted Smart Install message\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"Exploit\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Proof-of-concept exploit code\"}]"
+ },
+ {
+  "wnd_id": "10215_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10235_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"phishing\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerability\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patch\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"client information\"}]"
+ },
+ {
+  "wnd_id": "10235_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10242_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"Phishing\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"scammers\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fixes or updates\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"demanding payment\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Cyber Monday and Christmas shoppers\"}]"
+ },
+ {
+  "wnd_id": "10242_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"fraudsters\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"Black Friday and Cyber Monday scams\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fake competition\"}]"
+ },
+ {
+  "wnd_id": "10251_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"extorted\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"encryption\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"compromised\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}]"
+ },
+ {
+  "wnd_id": "10252_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"crypto-ransomware\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"up-to-date backups\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"personal devices\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"corporate networks\"}]"
+ },
+ {
+  "wnd_id": "10253_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerability\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"updated\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"in-app phishing attacks\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"viewing and modifying network traffic\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"stealing credentials\"}]"
+ },
+ {
+  "wnd_id": "10253_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10261_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"critical\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"resolved\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exploited\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"leaked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exposed\"}]"
+ },
+ {
+  "wnd_id": "10261_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10262_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"security issues\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"September Android security update\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"no reports of users being affected\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"there are no reports of any active customer exploitation or abuse through the reported issues\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"Google in the latest security bulletin notes that the September Android security patch level\"}}"
+ },
+ {
+  "wnd_id": "10267_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerable\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"security updates\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Exploit\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"denial-of-service condition\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"remote code execution vulnerability\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"heap-based buffer-overflow vulnerability\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Windows Domain Name System (DNS)\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Windows servers\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"DNS servers\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"affected systems\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"users\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"customers\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"information security\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"infosec community\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Rendition Security\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Rally security\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Twitter\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial-of-service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Remote Code Execution Vulnerability\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Critical\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Arbitrary Code Execution\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Affected Systems\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Failed Exploit Attempts\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial Of Service Condition\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service Condition\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Denial of Service\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Den"
+ },
+ {
+  "wnd_id": "10274_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"Oracle patched\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exploit\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exploits\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"exploit chain\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"remote\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"no authentication\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"low-skilled attackers\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"no technical knowledge\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"real-time\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"real-time data\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"real-time data replication framework\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate installation\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"Oracle GoldenGate add-in options\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \""
+ },
+ {
+  "wnd_id": "10277_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"Security flaw\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"fix\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"posting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}]"
+ },
+ {
+  "wnd_id": "10279_0",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10280_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"Critical Patch Update\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"July Critical Patch Update\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"third-party components\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"remotely exploitable\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"non-Oracle CVEs\"}]"
+ },
+ {
+  "wnd_id": "10280_1",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"reported\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patches\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"missing part\"}]"
+ },
+ {
+  "wnd_id": "10286_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"high-severity flaws\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Cisco's updates\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"DoS attacks\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"FragmentSmack\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"critical hard-coded password bug\"}]"
+ },
+ {
+  "wnd_id": "10286_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10295_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"CVE-2018-0374\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"CVE-2018-0375\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"CVE-2018-0376\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"CVE-2018-0377\"}]"
+ },
+ {
+  "wnd_id": "10295_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10300_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"TV Licensing\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"scam email messages\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"TV Licensing website\"}]"
+ },
+ {
+  "wnd_id": "10300_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10311_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"trick\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"trojanized WhatsApp and Facebook apps\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Pallas\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"fake eFax\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"E-Toll notification\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"DHL branding\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"MEWKit\"}]"
+ },
+ {
+  "wnd_id": "10311_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"dupe\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"link-baiting phishing attacks\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"GDPR policies\"}]"
+ },
+ {
+  "wnd_id": "10314_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"malicious software\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"hijacked\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"shut down\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"encrypted data\"}]"
+ },
+ {
+  "wnd_id": "10314_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransom\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"Atlanta's network\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"ransom notes\"}]"
+ },
+ {
+  "wnd_id": "10314_2",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransom website\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"uploaded a couple of files\"}]"
+ },
+ {
+  "wnd_id": "10317_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"hacked\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"external party claims to have seized data\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"taken immediate steps to secure our computer systems\"}]"
+ },
+ {
+  "wnd_id": "10319_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"variant of ransomware\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"ransomware\"}]"
+ },
+ {
+  "wnd_id": "10330_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"remote code execution\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"KB 4461529\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"KB 4461585\"}]"
+ },
+ {
+  "wnd_id": "10334_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"Angler phishing campaign\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"real support account\"}]"
+ },
+ {
+  "wnd_id": "10346_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"multiple layers of computer protection in place\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"rebuild its databases and computer systems from the ground up\"}]"
+ },
+ {
+  "wnd_id": "10354_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerable\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"gained eip control\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"induced system crashes\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"hacks\"}]"
+ },
+ {
+  "wnd_id": "10355_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"new class of serious vulnerabilities\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"uninstall or disable\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"ciphertext to attackers\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"maliciously crafted\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"decrypt previously acquired messages\"}]"
+ },
+ {
+  "wnd_id": "10355_1",
+  "raw": "[]"
+ },
+ {
+  "wnd_id": "10364_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"compromised\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patched\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"pose as\"}]"
+ },
+ {
+  "wnd_id": "10364_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransoms\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"security flaws\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"security flaws\"}]"
+ },
+ {
+  "wnd_id": "10366_0",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vulnerability scan\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"Computer Fraud and Abuse Act (CFAA)\"}]"
+ },
+ {
+  "wnd_id": "10366_1",
+  "raw": "[{\"type\": \"Attack.Ransom\", \"trigger\": \"ransomware attack\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"posing as\"}]"
+ },
+ {
+  "wnd_id": "10378_0",
+  "raw": "[{\"type\": \"Discover.Vulnerability\", \"trigger\": \"CVE-2019-0006\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"CVE-2019-0007\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"patches\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"vMX series\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"libxml2 software library\"}]"
+ },
+ {
+  "wnd_id": "10384_0",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"clicking a link\"}, {\"type\": \"Attack.Phishing\", \"trigger\": \"divulging personal data\"}]"
+ },
+ {
+  "wnd_id": "10384_1",
+  "raw": "[{\"type\": \"Attack.Phishing\", \"trigger\": \"fraudulent\"}, {\"type\": \"Discover.Vulnerability\", \"trigger\": \"GDPR\"}, {\"type\": \"Patch.Vulnerability\", \"trigger\": \"GDPR\"}, {\"type\": \"Attack.Databreach\", \"trigger\": \"harvesting\"}, {\"type\": \"Attack.Ransom\", \"trigger\": \"keyloggers or ransomware\"}]"
+ }
+]

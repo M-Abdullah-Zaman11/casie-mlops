@@ -1,0 +1,19 @@
+# docker compose up --build        -> API on :8000, MLflow UI on :5000
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      MODEL_DIR: /models/casie-event-detector
+      MODEL_VERSION: ${MODEL_VERSION:-local}
+    volumes:
+      - ./models:/models:ro          # created by: python scripts/export_model.py
+    restart: unless-stopped
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:latest
+    command: mlflow server --host 0.0.0.0 --port 5000 --backend-store-uri sqlite:////mlflow/mlflow.db --default-artifact-root /mlflow/artifacts
+    ports: ["5000:5000"]
+    volumes:
+      - mlflow-data:/mlflow
+volumes:
+  mlflow-data:

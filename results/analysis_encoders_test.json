@@ -1,0 +1,1657 @@
+{
+ "E0": {
+  "scores": {
+   "trigger_cls": {
+    "precision": 0.48162627052384677,
+    "recall": 0.48580441640378547,
+    "f1": 0.48370632116215156,
+    "match": 616,
+    "pred": 1279,
+    "gold": 1268
+   },
+   "trigger_id": {
+    "precision": 0.490226739640344,
+    "recall": 0.4944794952681388,
+    "f1": 0.4923439340400471,
+    "match": 627,
+    "pred": 1279,
+    "gold": 1268
+   },
+   "per_type": {
+    "Attack.Databreach": {
+     "precision": 0.5166051660516605,
+     "recall": 0.5243445692883895,
+     "f1": 0.520446096654275,
+     "match": 140,
+     "pred": 271,
+     "gold": 267
+    },
+    "Attack.Phishing": {
+     "precision": 0.5567567567567567,
+     "recall": 0.4618834080717489,
+     "f1": 0.5049019607843137,
+     "match": 103,
+     "pred": 185,
+     "gold": 223
+    },
+    "Attack.Ransom": {
+     "precision": 0.49107142857142855,
+     "recall": 0.43478260869565216,
+     "f1": 0.46121593291404606,
+     "match": 110,
+     "pred": 224,
+     "gold": 253
+    },
+    "Discover.Vulnerability": {
+     "precision": 0.4258241758241758,
+     "recall": 0.5016181229773463,
+     "f1": 0.4606240713224369,
+     "match": 155,
+     "pred": 364,
+     "gold": 309
+    },
+    "Patch.Vulnerability": {
+     "precision": 0.4595744680851064,
+     "recall": 0.5,
+     "f1": 0.4789356984478936,
+     "match": 108,
+     "pred": 235,
+     "gold": 216
+    }
+   },
+   "macro_f1": 0.48522475202459303,
+   "overlap_cls": {
+    "precision": 0.6020328381548085,
+    "recall": 0.6072555205047319,
+    "f1": 0.6046329014526894,
+    "match": 770,
+    "pred": 1279,
+    "gold": 1268
+   },
+   "preds_in_eventless_segments": 20,
+   "n_ungrounded_or_invalid": 0
+  },
+  "errors": {
+   "correct": 616,
+   "missed": 485,
+   "spurious": 496,
+   "boundary": 154,
+   "boundary_pred_inside_gold": 113,
+   "boundary_pred_contains_gold": 19,
+   "wrong_type": 11,
+   "boundary_determiner_only": 17,
+   "boundary_wrong_type": 2
+  },
+  "recall_by_realis": {
+   "Actual": 0.4981,
+   "Generic": 0.4638,
+   "Other": 0.4682
+  },
+  "event_free_sentences": 1479,
+  "event_free_sentences_with_pred": 269,
+  "event_free_sentence_fp_rate": 0.1819,
+  "ci95_f1": {
+   "lo": 0.4534927157265596,
+   "hi": 0.5172910662824208,
+   "mean": 0.48410771508353406
+  },
+  "examples": {
+   "missed": [
+    {
+     "wnd": "29_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "explained"
+     ],
+     "ctx": "In an email sent to users on 26th December, the site [[explained]] that hackers were able to conduct this breach by exploiting"
+    },
+    {
+     "wnd": "29_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "exploiting"
+     ],
+     "ctx": " explained that hackers were able to conduct this breach by [[exploiting]] a known vulnerability in outdated vBulletin forum software."
+    },
+    {
+     "wnd": "29_0",
+     "gold": [
+      "Attack.Databreach",
+      "was hacked"
+     ],
+     "ctx": "e country. In May 2016, Pakistan\u2019s real estate giant\u00a0Zameen [[was hacked]] by a Bangladeshi hacker\u00a0who leaked its entire database afte"
+    },
+    {
+     "wnd": "29_0",
+     "gold": [
+      "Attack.Databreach",
+      "the forums hacked"
+     ],
+     "ctx": "letin and not updating it to its latest version. Until now, [[the forums hacked]] due to vulnerability in outdated vBulletin forum software i"
+    },
+    {
+     "wnd": "59_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "analysed"
+     ],
+     "ctx": "everaging a\u00a0DLL side-loading\u00a0vulnerability. The DOC file we [[analysed]] (SHA1 d336b8424a65f5c0b83328aa89089c2e4ddbcf72) was named \u201c"
+    },
+    {
+     "wnd": "61_0",
+     "gold": [
+      "Attack.Databreach",
+      "two different incidents"
+     ],
+     "ctx": " that platform is completely secure. That\u2019s why in 2016, in [[two different incidents]], hackers leaked more than 36 million and 58 million account"
+    },
+    {
+     "wnd": "61_0",
+     "gold": [
+      "Attack.Ransom",
+      "The attacks"
+     ],
+     "ctx": "tions have already paid the ransom to obtain the lost data. [[The attacks]] on MongoDB databases have been going on for more than a wee"
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Phishing",
+      "the attacks"
+     ],
+     "ctx": "hments into opening dangerous email attachments. What makes [[the attacks]] unusual, however, is just how the attackers tricked users i"
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Phishing",
+      "tricked"
+     ],
+     "ctx": "kes the attacks unusual, however, is just how the attackers [[tricked]] users into clicking on the malware-infected attachments. As"
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Phishing",
+      "send"
+     ],
+     "ctx": "ad teacher or financial administrator claiming they need to [[send]] guidance forms to the individual directly, as they contain "
+    },
+    {
+     "wnd": "81_0",
+     "gold": [
+      "Attack.Phishing",
+      "The attacks"
+     ],
+     "ctx": "and transmission, construction, and engineering industries. [[The attacks]] take the form of emails purportedly from famous companies\u00a0\u2013"
+    },
+    {
+     "wnd": "81_0",
+     "gold": [
+      "Attack.Phishing",
+      "purportedly from"
+     ],
+     "ctx": "engineering industries. The attacks take the form of emails [[purportedly from]] famous companies\u00a0\u2013 such as DHL and Saudi Aramco \u2013 and most "
+    }
+   ],
+   "spurious": [
+    {
+     "wnd": "29_0",
+     "pred": [
+      "Attack.Databreach",
+      "this breach"
+     ],
+     "ctx": "ember, the site explained that hackers were able to conduct [[this breach]] by exploiting a known vulnerability in outdated vBulletin f"
+    },
+    {
+     "wnd": "29_0",
+     "pred": [
+      "Patch.Vulnerability",
+      "updating"
+     ],
+     "ctx": "016, has been a bad year for anyone using\u00a0vBulletin and not [[updating]] it to its latest version. Until now, the forums hacked due "
+    },
+    {
+     "wnd": "59_0",
+     "pred": [
+      "Discover.Vulnerability",
+      "was discovered"
+     ],
+     "ctx": "second version \u201c2.1-LNK\u201d with the network tag \u201cStrangeLove\u201d [[was discovered]] shortly after. In this blog we will detail our discovery of"
+    },
+    {
+     "wnd": "59_0",
+     "pred": [
+      "Discover.Vulnerability",
+      "was reported"
+     ],
+     "ctx": "have been distributed since September 2016. In 2013 MM Core [[was reported]] to target Middle Eastern and Central Asian countries. Our o"
+    },
+    {
+     "wnd": "59_0",
+     "pred": [
+      "Attack.Databreach",
+      "extract"
+     ],
+     "ctx": "CVE-2015-1641 Microsoft Word vulnerability which it uses to [[extract]] embedded malware. The extracted malware is then executed by"
+    },
+    {
+     "wnd": "59_0",
+     "pred": [
+      "Attack.Ransom",
+      "drops"
+     ],
+     "ctx": "ocument exploits CVE-2015-1641 and executes\u00a0shellcode which [[drops]] a legitimate Microsoft executable along with a trojanised D"
+    },
+    {
+     "wnd": "59_1",
+     "pred": [
+      "Attack.Databreach",
+      "extract"
+     ],
+     "ctx": "decrypted and executed in memory, the MM Core backdoor\u00a0will [[extract]] and install an embedded downloader when it is first run and"
+    },
+    {
+     "wnd": "61_0",
+     "pred": [
+      "Discover.Vulnerability",
+      "was discovered"
+     ],
+     "ctx": "latest rate is 1 Bitcoin = USD1063.93. The hacking campaign [[was discovered]] by security researcher Victor Gevers, co-founder of GDI Fou"
+    },
+    {
+     "wnd": "61_0",
+     "pred": [
+      "Attack.Databreach",
+      "exposed"
+     ],
+     "ctx": "If they used a fully automated tool, we might have seen all [[exposed]] MongoDB databases being hijacked in one swift move\u201d. But th"
+    },
+    {
+     "wnd": "61_0",
+     "pred": [
+      "Attack.Databreach",
+      "obtain"
+     ],
+     "ctx": "ow, 16 admins/organizations have already paid the ransom to [[obtain]] the lost data. The attacks on MongoDB databases have been g"
+    },
+    {
+     "wnd": "63_0",
+     "pred": [
+      "Attack.Databreach",
+      "collected"
+     ],
+     "ctx": "the supply chain also spiked sharply this year. Threat data [[collected]] and evaluated by SurfWatch Labs shows that the percentage o"
+    },
+    {
+     "wnd": "63_0",
+     "pred": [
+      "Discover.Vulnerability",
+      "disclosed"
+     ],
+     "ctx": "oubled over the past year \u2013 and that only includes publicly [[disclosed]] breaches. \u201cThe large-scale attacks we\u2019ve seen this year hig"
+    }
+   ],
+   "boundary": [
+    {
+     "wnd": "63_0",
+     "gold": [
+      "Attack.Databreach",
+      "data collected"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "collected"
+     ],
+     "ctx": "ntelligence provider SurfWatch Labs. In 2016, the amount of [[data collected]] on service interruption rose 162% over the year prior due t"
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Ransom",
+      "can be demanded"
+     ],
+     "pred": [
+      "Attack.Ransom",
+      "demanded"
+     ],
+     "ctx": "he ransomware infection. According to reports, up to \u00a38,000 [[can be demanded]] for the safe decryption of files on the victims\u2019 computers."
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Phishing",
+      "have posed as being"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "posed as"
+     ],
+     "ctx": ", money that few schools can afford to spend. Similar scams [[have posed as being]] from telecoms providers claiming to need to speak to the he"
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Ransom",
+      "be extorted"
+     ],
+     "pred": [
+      "Attack.Ransom",
+      "extorted"
+     ],
+     "ctx": " email attachments will be opened. More money can typically [[be extorted]] from an organisation than an individual, with some corporat"
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Ransom",
+      "paid out"
+     ],
+     "pred": [
+      "Attack.Ransom",
+      "paid"
+     ],
+     "ctx": "anisation than an individual, with some corporations having [[paid out]] huge sums to blackmailers after having their data locked aw"
+    },
+    {
+     "wnd": "81_0",
+     "gold": [
+      "Attack.Phishing",
+      "were sent"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "were sent from"
+     ],
+     "ctx": " famous companies\u00a0\u2013 such as DHL and Saudi Aramco \u2013 and most [[were sent]] from \u201clegitimate email addresses belonging to valid organiz"
+    },
+    {
+     "wnd": "81_0",
+     "gold": [
+      "Attack.Databreach",
+      "could have accessed"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "have accessed"
+     ],
+     "ctx": "n specifically for this attack\u201d. Kaspersky says the\u00a0hackers [[could have accessed]] and read previous communications between the target and the"
+    },
+    {
+     "wnd": "81_0",
+     "gold": [
+      "Attack.Databreach",
+      "steal"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "can steal"
+     ],
+     "ctx": "licious aspect of the email. If the email is opened, it can [[steal]] the user\u2019s authentication credentials, which are send to a "
+    },
+    {
+     "wnd": "198_0",
+     "gold": [
+      "Attack.Databreach",
+      "would collect"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "collect"
+     ],
+     "ctx": "hen opened would covertly install their malware. EyePyramid [[would collect]] information from the target's system, such as passwords, se"
+    },
+    {
+     "wnd": "296_0",
+     "gold": [
+      "Attack.Ransom",
+      "paying up the demanded ransom"
+     ],
+     "pred": [
+      "Attack.Ransom",
+      "demanded"
+     ],
+     "ctx": "y way victims can regain access to their stolen files is by [[paying up the demanded ransom]]. Satan's ransom note instructs victims to install the Tor b"
+    },
+    {
+     "wnd": "297_1",
+     "gold": [
+      "Patch.Vulnerability",
+      "completely fix"
+     ],
+     "pred": [
+      "Patch.Vulnerability",
+      "fix"
+     ],
+     "ctx": " that came with iOS 9.3 and OS X 10.11.4 (though they don\u2019t [[completely fix]] the problem). Tellingly, the flaws can\u2019t be used to exploit"
+    },
+    {
+     "wnd": "341_0",
+     "gold": [
+      "Attack.Databreach",
+      "collect and download"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "collect"
+     ],
+     "ctx": " WE STILL CAN SELLING IT FOR SPAM, FAKE, BANK CRIME etc\u2026 We [[collect and download]] all of your personal data. All information about your socia"
+    }
+   ],
+   "wrong_type": [
+    {
+     "wnd": "297_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "exposed"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "exposed"
+     ],
+     "ctx": "released in March by researchers at John Hopkins University [[exposed]] weaknesses in Apple\u2019s iMessage encryption protocol. It was "
+    },
+    {
+     "wnd": "297_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "were exposed"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "were exposed"
+     ],
+     "ctx": "ne thing that should be made clear is that these weaknesses [[were exposed]] as a result of months of investigation by an expert team of"
+    },
+    {
+     "wnd": "342_0",
+     "gold": [
+      "Attack.Ransom",
+      "displays"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "displays"
+     ],
+     "ctx": "statement. \"If granted, the ransomware locks the device and [[displays]] a message demanding payment.\" The payment demanded was 0.2 "
+    },
+    {
+     "wnd": "510_0",
+     "gold": [
+      "Attack.Databreach",
+      "disclose"
+     ],
+     "pred": [
+      "Discover.Vulnerability",
+      "disclose"
+     ],
+     "ctx": "clear text. Furthermore, if attackers wanted to, they could [[disclose]] that password simply by accessing a particular URL. An atta"
+    },
+    {
+     "wnd": "619_0",
+     "gold": [
+      "Attack.Ransom",
+      "were hit"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "were hit"
+     ],
+     "ctx": "n\u2019t due simply to a rush to buy flowers. Dozens of florists [[were hit]] by targeted DDoS attacks during their busiest time of the y"
+    },
+    {
+     "wnd": "1526_0",
+     "gold": [
+      "Attack.Databreach",
+      "these attacks"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "these attacks"
+     ],
+     "ctx": "to disguise the original malicious links. The motive behind [[these attacks]] was to steal credentials and spy on the victims. As per the"
+    },
+    {
+     "wnd": "2073_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "has released"
+     ],
+     "pred": [
+      "Patch.Vulnerability",
+      "has released"
+     ],
+     "ctx": "Independent security researcher Dawid Golunski [[has released]] a proof-of-concept exploit code for an unauthenticated remo"
+    },
+    {
+     "wnd": "10178_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "have been issued"
+     ],
+     "pred": [
+      "Patch.Vulnerability",
+      "have been issued"
+     ],
+     "ctx": " flaws, CVE-2018-15414, CVE-2018-15421, and CVE-2018-15422, [[have been issued]] a base score of 7.8. According to the Cisco Product Securit"
+    },
+    {
+     "wnd": "10261_0",
+     "gold": [
+      "Patch.Vulnerability",
+      "impacts"
+     ],
+     "pred": [
+      "Discover.Vulnerability",
+      "impacts"
+     ],
+     "ctx": " which over a hundred bugs were squashed. The patch release [[impacts]] Adobe Flash, Acrobat and Reader, Experience Manager, and Cr"
+    },
+    {
+     "wnd": "10279_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "exposed"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "exposed"
+     ],
+     "ctx": "en in the limelight this year with hardware vulnerabilities [[exposed]], known as Spectre and Meltdown. The new designs have of cou"
+    },
+    {
+     "wnd": "10300_0",
+     "gold": [
+      "Attack.Phishing",
+      "have received"
+     ],
+     "pred": [
+      "Patch.Vulnerability",
+      "have received"
+     ],
+     "ctx": "ny links within the email. \u201cA small number of our customers [[have received]] scam email messages saying they are due a refund,\u201d a spokes"
+    }
+   ],
+   "boundary_wrong_type": [
+    {
+     "wnd": "2065_0",
+     "gold": [
+      "Attack.Phishing",
+      "have been circulating"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "circulating"
+     ],
+     "ctx": "d to deal with it.\" Similar Google Docs scams in particular [[have been circulating]] since at least 2014, but that doesn't make them any easier "
+    },
+    {
+     "wnd": "10261_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "are described"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "are described as"
+     ],
+     "ctx": " Cloud. Two of the vulnerabilities disclosed in the release [[are described]] as critical and affect Acrobat and Reader. In July, Adobe i"
+    }
+   ]
+  }
+ },
+ "E1": {
+  "scores": {
+   "trigger_cls": {
+    "precision": 0.5643153526970954,
+    "recall": 0.6435331230283912,
+    "f1": 0.6013264554163595,
+    "match": 816,
+    "pred": 1446,
+    "gold": 1268
+   },
+   "trigger_id": {
+    "precision": 0.5684647302904564,
+    "recall": 0.6482649842271293,
+    "f1": 0.6057479734708916,
+    "match": 822,
+    "pred": 1446,
+    "gold": 1268
+   },
+   "per_type": {
+    "Attack.Databreach": {
+     "precision": 0.5508196721311476,
+     "recall": 0.6292134831460674,
+     "f1": 0.5874125874125874,
+     "match": 168,
+     "pred": 305,
+     "gold": 267
+    },
+    "Attack.Phishing": {
+     "precision": 0.5897435897435898,
+     "recall": 0.6188340807174888,
+     "f1": 0.6039387308533917,
+     "match": 138,
+     "pred": 234,
+     "gold": 223
+    },
+    "Attack.Ransom": {
+     "precision": 0.5322033898305085,
+     "recall": 0.6205533596837944,
+     "f1": 0.572992700729927,
+     "match": 157,
+     "pred": 295,
+     "gold": 253
+    },
+    "Discover.Vulnerability": {
+     "precision": 0.5376044568245125,
+     "recall": 0.6245954692556634,
+     "f1": 0.5778443113772456,
+     "match": 193,
+     "pred": 359,
+     "gold": 309
+    },
+    "Patch.Vulnerability": {
+     "precision": 0.6324110671936759,
+     "recall": 0.7407407407407407,
+     "f1": 0.6823027718550106,
+     "match": 160,
+     "pred": 253,
+     "gold": 216
+    }
+   },
+   "macro_f1": 0.6048982204456325,
+   "overlap_cls": {
+    "precision": 0.6991701244813278,
+    "recall": 0.7973186119873817,
+    "f1": 0.7450257921886515,
+    "match": 1011,
+    "pred": 1446,
+    "gold": 1268
+   },
+   "preds_in_eventless_segments": 5,
+   "n_ungrounded_or_invalid": 0
+  },
+  "errors": {
+   "correct": 816,
+   "boundary": 195,
+   "boundary_pred_inside_gold": 133,
+   "missed": 249,
+   "spurious": 427,
+   "boundary_determiner_only": 21,
+   "boundary_pred_contains_gold": 39,
+   "wrong_type": 6,
+   "boundary_wrong_type": 2
+  },
+  "recall_by_realis": {
+   "Actual": 0.6776,
+   "Generic": 0.5789,
+   "Other": 0.6012
+  },
+  "event_free_sentences": 1479,
+  "event_free_sentences_with_pred": 167,
+  "event_free_sentence_fp_rate": 0.1129,
+  "ci95_f1": {
+   "lo": 0.5708692247454973,
+   "hi": 0.6311535635562088,
+   "mean": 0.6013074174315699
+  },
+  "examples": {
+   "boundary": [
+    {
+     "wnd": "29_0",
+     "gold": [
+      "Attack.Databreach",
+      "the forums hacked"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "hacked"
+     ],
+     "ctx": "letin and not updating it to its latest version. Until now, [[the forums hacked]] due to vulnerability in outdated vBulletin forum software i"
+    },
+    {
+     "wnd": "61_0",
+     "gold": [
+      "Attack.Ransom",
+      "The attacks"
+     ],
+     "pred": [
+      "Attack.Ransom",
+      "attacks"
+     ],
+     "ctx": "tions have already paid the ransom to obtain the lost data. [[The attacks]] on MongoDB databases have been going on for more than a wee"
+    },
+    {
+     "wnd": "63_0",
+     "gold": [
+      "Attack.Databreach",
+      "data collected"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "collected"
+     ],
+     "ctx": "ntelligence provider SurfWatch Labs. In 2016, the amount of [[data collected]] on service interruption rose 162% over the year prior due t"
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Phishing",
+      "have posed as being"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "posed as being"
+     ],
+     "ctx": ", money that few schools can afford to spend. Similar scams [[have posed as being]] from telecoms providers claiming to need to speak to the he"
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Ransom",
+      "be extorted"
+     ],
+     "pred": [
+      "Attack.Ransom",
+      "be extorted from"
+     ],
+     "ctx": " email attachments will be opened. More money can typically [[be extorted]] from an organisation than an individual, with some corporat"
+    },
+    {
+     "wnd": "81_0",
+     "gold": [
+      "Attack.Phishing",
+      "The attacks"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "The"
+     ],
+     "ctx": "and transmission, construction, and engineering industries. [[The attacks]] take the form of emails purportedly from famous companies\u00a0\u2013"
+    },
+    {
+     "wnd": "81_0",
+     "gold": [
+      "Attack.Phishing",
+      "purportedly from"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "purportedly"
+     ],
+     "ctx": "engineering industries. The attacks take the form of emails [[purportedly from]] famous companies\u00a0\u2013 such as DHL and Saudi Aramco \u2013 and most "
+    },
+    {
+     "wnd": "81_0",
+     "gold": [
+      "Attack.Phishing",
+      "were sent"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "were sent from"
+     ],
+     "ctx": " famous companies\u00a0\u2013 such as DHL and Saudi Aramco \u2013 and most [[were sent]] from \u201clegitimate email addresses belonging to valid organiz"
+    },
+    {
+     "wnd": "81_0",
+     "gold": [
+      "Attack.Databreach",
+      "could have accessed"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "have accessed and read"
+     ],
+     "ctx": "n specifically for this attack\u201d. Kaspersky says the\u00a0hackers [[could have accessed]] and read previous communications between the target and the"
+    },
+    {
+     "wnd": "134_0",
+     "gold": [
+      "Attack.Phishing",
+      "Business E-Mail Compromise"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "Compromise"
+     ],
+     "ctx": "w years, we have seen this exploited in a specific form of \"[[Business E-Mail Compromise]],\" where an attacker is injecting e-mails into conversations"
+    },
+    {
+     "wnd": "198_0",
+     "gold": [
+      "Attack.Phishing",
+      "sent"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "sent to"
+     ],
+     "ctx": "named EyePyramid. The men used simple spear-phishing emails [[sent]] to the high-ranking officials they wanted to infect. The em"
+    },
+    {
+     "wnd": "198_0",
+     "gold": [
+      "Attack.Databreach",
+      "would collect"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "collect"
+     ],
+     "ctx": "hen opened would covertly install their malware. EyePyramid [[would collect]] information from the target's system, such as passwords, se"
+    }
+   ],
+   "missed": [
+    {
+     "wnd": "29_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "explained"
+     ],
+     "ctx": "In an email sent to users on 26th December, the site [[explained]] that hackers were able to conduct this breach by exploiting"
+    },
+    {
+     "wnd": "29_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "exploiting"
+     ],
+     "ctx": " explained that hackers were able to conduct this breach by [[exploiting]] a known vulnerability in outdated vBulletin forum software."
+    },
+    {
+     "wnd": "29_0",
+     "gold": [
+      "Attack.Databreach",
+      "this breach"
+     ],
+     "ctx": "er of affected users, we at HackRead have inside details on [[this breach]] according to which the number of targeted users impacted by"
+    },
+    {
+     "wnd": "59_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "analysed"
+     ],
+     "ctx": "everaging a\u00a0DLL side-loading\u00a0vulnerability. The DOC file we [[analysed]] (SHA1 d336b8424a65f5c0b83328aa89089c2e4ddbcf72) was named \u201c"
+    },
+    {
+     "wnd": "61_0",
+     "gold": [
+      "Attack.Databreach",
+      "two different incidents"
+     ],
+     "ctx": " that platform is completely secure. That\u2019s why in 2016, in [[two different incidents]], hackers leaked more than 36 million and 58 million account"
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Phishing",
+      "the attacks"
+     ],
+     "ctx": "hments into opening dangerous email attachments. What makes [[the attacks]] unusual, however, is just how the attackers tricked users i"
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Phishing",
+      "send"
+     ],
+     "ctx": "ad teacher or financial administrator claiming they need to [[send]] guidance forms to the individual directly, as they contain "
+    },
+    {
+     "wnd": "157_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "warning"
+     ],
+     "ctx": "child pornography site] we have always had a big JavaScript [[warning]] if you have it enabled,\" one user on a dark web child abuse"
+    },
+    {
+     "wnd": "157_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "wrote"
+     ],
+     "ctx": "u have it enabled,\" one user on a dark web child abuse site [[wrote]] in December of last year. JavaScript is sometimes used as a"
+    },
+    {
+     "wnd": "157_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "doesn't just warn"
+     ],
+     "ctx": "which could ultimately reveal their identity. But this site [[doesn't just warn]] people about the dangers of JavaScript. Tails is an operati"
+    },
+    {
+     "wnd": "199_0",
+     "gold": [
+      "Attack.Phishing",
+      "came from"
+     ],
+     "ctx": "buyers\u2019 email address. The order confirmation looks like it [[came from]] Amazon (it appears to come from the auto-confirm@amazon-pay"
+    },
+    {
+     "wnd": "199_0",
+     "gold": [
+      "Attack.Phishing",
+      "instructs"
+     ],
+     "ctx": "il address), but was in fact sent by the scammer. The order [[instructs]] the user to pay via direct bank transfer, to a private bank"
+    }
+   ],
+   "spurious": [
+    {
+     "wnd": "29_0",
+     "pred": [
+      "Attack.Databreach",
+      "this breach"
+     ],
+     "ctx": "ember, the site explained that hackers were able to conduct [[this breach]] by exploiting a known vulnerability in outdated vBulletin f"
+    },
+    {
+     "wnd": "29_0",
+     "pred": [
+      "Attack.Databreach",
+      "data"
+     ],
+     "ctx": "orum software include Clash of Kings forum with 1.6 million [[data]] stolen, Epic games forum with 800,000 accounts stolen,\u00a0Gran"
+    },
+    {
+     "wnd": "29_0",
+     "pred": [
+      "Attack.Databreach",
+      "stolen"
+     ],
+     "ctx": "software include Clash of Kings forum with 1.6 million data [[stolen]], Epic games forum with 800,000 accounts stolen,\u00a0Grand Theft"
+    },
+    {
+     "wnd": "29_0",
+     "pred": [
+      "Attack.Databreach",
+      "stolen"
+     ],
+     "ctx": "million data stolen, Epic games forum with 800,000 accounts [[stolen]],\u00a0Grand Theft Auto (GTA) forum, Russia\u2019s\u00a0Mail.ru\u00a0with 27 mil"
+    },
+    {
+     "wnd": "29_0",
+     "pred": [
+      "Attack.Databreach",
+      "stolen"
+     ],
+     "ctx": "Auto (GTA) forum, Russia\u2019s\u00a0Mail.ru\u00a0with 27 million accounts [[stolen]], LifeBoat\u00a0forum with 7 million accounts stolen and Exile Mo"
+    },
+    {
+     "wnd": "29_0",
+     "pred": [
+      "Attack.Databreach",
+      "stolen"
+     ],
+     "ctx": "ion accounts stolen, LifeBoat\u00a0forum with 7 million accounts [[stolen]] and Exile Mod gaming forum with 12,000 accounts stolen."
+    },
+    {
+     "wnd": "29_0",
+     "pred": [
+      "Attack.Databreach",
+      "stolen"
+     ],
+     "ctx": "unts stolen and Exile Mod gaming forum with 12,000 accounts [[stolen]]."
+    },
+    {
+     "wnd": "59_0",
+     "pred": [
+      "Discover.Vulnerability",
+      "reported"
+     ],
+     "ctx": " executed in memory by a downloader component. It\u00a0was first [[reported]] in 2013 under the version number \u201c2.0-LNK\u201d where it\u00a0used th"
+    },
+    {
+     "wnd": "59_0",
+     "pred": [
+      "Discover.Vulnerability",
+      "was discovered"
+     ],
+     "ctx": "second version \u201c2.1-LNK\u201d with the network tag \u201cStrangeLove\u201d [[was discovered]] shortly after. In this blog we will detail our discovery of"
+    },
+    {
+     "wnd": "59_0",
+     "pred": [
+      "Discover.Vulnerability",
+      "our discovery"
+     ],
+     "ctx": "\u201d was discovered shortly after. In this blog we will detail [[our discovery]] of\u00a0the next two versions of MM Core,\u00a0namely \u201cBigBoss\u201d (2.2-"
+    },
+    {
+     "wnd": "61_0",
+     "pred": [
+      "Attack.Databreach",
+      "The"
+     ],
+     "ctx": "o increasing and the latest rate is 1 Bitcoin = USD1063.93. [[The]] hacking campaign was discovered by security researcher Vict"
+    },
+    {
+     "wnd": "61_0",
+     "pred": [
+      "Discover.Vulnerability",
+      "discovered"
+     ],
+     "ctx": "st rate is 1 Bitcoin = USD1063.93. The hacking campaign was [[discovered]] by security researcher Victor Gevers, co-founder of GDI Fou"
+    }
+   ],
+   "wrong_type": [
+    {
+     "wnd": "1718_0",
+     "gold": [
+      "Attack.Databreach",
+      "published"
+     ],
+     "pred": [
+      "Discover.Vulnerability",
+      "published"
+     ],
+     "ctx": " for\u00a0espionage, vandalism or document theft. The group\u00a0also [[published]] another set of documents that show that the NSA penetrated "
+    },
+    {
+     "wnd": "2925_0",
+     "gold": [
+      "Attack.Databreach",
+      "hit"
+     ],
+     "pred": [
+      "Attack.Ransom",
+      "hit"
+     ],
+     "ctx": "cashing in on the underground cybercrime community. Hackers [[hit]] the QNB in April 2016 and the UAE InvestBank in May 2016. T"
+    },
+    {
+     "wnd": "10073_0",
+     "gold": [
+      "Attack.Phishing",
+      "receiving"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "receiving"
+     ],
+     "ctx": "nal and financial information. A Westwood resident reported [[receiving]] an authentic looking email \u2018invoice\u2019 from the Apple Store i"
+    },
+    {
+     "wnd": "10145_0",
+     "gold": [
+      "Patch.Vulnerability",
+      "announced"
+     ],
+     "pred": [
+      "Discover.Vulnerability",
+      "announced"
+     ],
+     "ctx": "As part of its monthly Update Tuesday, Microsoft [[announced]] this week that they\u2019ve released a preliminary fix for a vul"
+    },
+    {
+     "wnd": "10261_0",
+     "gold": [
+      "Patch.Vulnerability",
+      "impacts"
+     ],
+     "pred": [
+      "Discover.Vulnerability",
+      "impacts"
+     ],
+     "ctx": " which over a hundred bugs were squashed. The patch release [[impacts]] Adobe Flash, Acrobat and Reader, Experience Manager, and Cr"
+    },
+    {
+     "wnd": "10295_0",
+     "gold": [
+      "Patch.Vulnerability",
+      "released"
+     ],
+     "pred": [
+      "Discover.Vulnerability",
+      "released"
+     ],
+     "ctx": "avoc in the software's databases. This week, the tech giant [[released]] a security advisory detailing four vulnerabilities which co"
+    }
+   ],
+   "boundary_wrong_type": [
+    {
+     "wnd": "10073_0",
+     "gold": [
+      "Attack.Phishing",
+      "be taken to"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "be taken"
+     ],
+     "ctx": "w Your Order\u2019. If you click on this link, you will no doubt [[be taken to]] a fake server and a page asking you to provide personal inf"
+    },
+    {
+     "wnd": "10209_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "has now received CVE"
+     ],
+     "pred": [
+      "Patch.Vulnerability",
+      "has now received"
+     ],
+     "ctx": "g instead of a new vulnerability. The patched vulnerability [[has now received CVE]] number CVE-2018-15979 \u201cto reflect that the patch is availab"
+    }
+   ]
+  }
+ },
+ "E2": {
+  "scores": {
+   "trigger_cls": {
+    "precision": 0.6107744107744107,
+    "recall": 0.7152996845425867,
+    "f1": 0.6589175444969124,
+    "match": 907,
+    "pred": 1485,
+    "gold": 1268
+   },
+   "trigger_id": {
+    "precision": 0.6127946127946128,
+    "recall": 0.7176656151419558,
+    "f1": 0.6610969851071558,
+    "match": 910,
+    "pred": 1485,
+    "gold": 1268
+   },
+   "per_type": {
+    "Attack.Databreach": {
+     "precision": 0.5676567656765676,
+     "recall": 0.6441947565543071,
+     "f1": 0.6035087719298246,
+     "match": 172,
+     "pred": 303,
+     "gold": 267
+    },
+    "Attack.Phishing": {
+     "precision": 0.642570281124498,
+     "recall": 0.7174887892376681,
+     "f1": 0.6779661016949153,
+     "match": 160,
+     "pred": 249,
+     "gold": 223
+    },
+    "Attack.Ransom": {
+     "precision": 0.5886287625418061,
+     "recall": 0.6956521739130435,
+     "f1": 0.6376811594202899,
+     "match": 176,
+     "pred": 299,
+     "gold": 253
+    },
+    "Discover.Vulnerability": {
+     "precision": 0.5951742627345844,
+     "recall": 0.7184466019417476,
+     "f1": 0.6510263929618768,
+     "match": 222,
+     "pred": 373,
+     "gold": 309
+    },
+    "Patch.Vulnerability": {
+     "precision": 0.6781609195402298,
+     "recall": 0.8194444444444444,
+     "f1": 0.7421383647798742,
+     "match": 177,
+     "pred": 261,
+     "gold": 216
+    }
+   },
+   "macro_f1": 0.6624641581573562,
+   "overlap_cls": {
+    "precision": 0.7326599326599327,
+    "recall": 0.8580441640378549,
+    "f1": 0.7904104613149291,
+    "match": 1088,
+    "pred": 1485,
+    "gold": 1268
+   },
+   "preds_in_eventless_segments": 4,
+   "n_ungrounded_or_invalid": 0
+  },
+  "errors": {
+   "correct": 907,
+   "boundary": 181,
+   "boundary_determiner_only": 21,
+   "missed": 176,
+   "spurious": 393,
+   "boundary_pred_inside_gold": 100,
+   "boundary_pred_contains_gold": 58,
+   "boundary_wrong_type": 1,
+   "wrong_type": 3
+  },
+  "recall_by_realis": {
+   "Actual": 0.7408,
+   "Generic": 0.6678,
+   "Other": 0.6821
+  },
+  "event_free_sentences": 1479,
+  "event_free_sentences_with_pred": 168,
+  "event_free_sentence_fp_rate": 0.1136,
+  "ci95_f1": {
+   "lo": 0.6309565217391304,
+   "hi": 0.6852664576802509,
+   "mean": 0.6586393254347215
+  },
+  "examples": {
+   "boundary": [
+    {
+     "wnd": "29_0",
+     "gold": [
+      "Attack.Databreach",
+      "this breach"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "breach"
+     ],
+     "ctx": "according to which the number of targeted users impacted by [[this breach]] goes over\u00a0674,775 users including names, emails, encrypted "
+    },
+    {
+     "wnd": "63_0",
+     "gold": [
+      "Attack.Databreach",
+      "data collected"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "collected"
+     ],
+     "ctx": "ntelligence provider SurfWatch Labs. In 2016, the amount of [[data collected]] on service interruption rose 162% over the year prior due t"
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Phishing",
+      "have posed as being"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "have posed as"
+     ],
+     "ctx": ", money that few schools can afford to spend. Similar scams [[have posed as being]] from telecoms providers claiming to need to speak to the he"
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Ransom",
+      "paid out"
+     ],
+     "pred": [
+      "Attack.Ransom",
+      "paid"
+     ],
+     "ctx": "anisation than an individual, with some corporations having [[paid out]] huge sums to blackmailers after having their data locked aw"
+    },
+    {
+     "wnd": "81_0",
+     "gold": [
+      "Attack.Phishing",
+      "The attacks"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "The"
+     ],
+     "ctx": "and transmission, construction, and engineering industries. [[The attacks]] take the form of emails purportedly from famous companies\u00a0\u2013"
+    },
+    {
+     "wnd": "81_0",
+     "gold": [
+      "Attack.Phishing",
+      "were sent"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "were sent from"
+     ],
+     "ctx": " famous companies\u00a0\u2013 such as DHL and Saudi Aramco \u2013 and most [[were sent]] from \u201clegitimate email addresses belonging to valid organiz"
+    },
+    {
+     "wnd": "81_0",
+     "gold": [
+      "Attack.Databreach",
+      "could have accessed"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "have accessed"
+     ],
+     "ctx": "n specifically for this attack\u201d. Kaspersky says the\u00a0hackers [[could have accessed]] and read previous communications between the target and the"
+    },
+    {
+     "wnd": "198_0",
+     "gold": [
+      "Attack.Phishing",
+      "sent"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "sent to"
+     ],
+     "ctx": "named EyePyramid. The men used simple spear-phishing emails [[sent]] to the high-ranking officials they wanted to infect. The em"
+    },
+    {
+     "wnd": "199_0",
+     "gold": [
+      "Attack.Phishing",
+      "appears to come from"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "come"
+     ],
+     "ctx": ". The order confirmation looks like it came from Amazon (it [[appears to come from]] the auto-confirm@amazon-payments-support.co.uk email addres"
+    },
+    {
+     "wnd": "265_0",
+     "gold": [
+      "Attack.Phishing",
+      "delivered"
+     ],
+     "pred": [
+      "Attack.Phishing",
+      "is usually delivered as"
+     ],
+     "ctx": "rotection as Backdoor.Phishing.FW. The decoy PDF is usually [[delivered]] as an email attachment named,\u201cinvoice\u201d in an attempt to lur"
+    },
+    {
+     "wnd": "297_1",
+     "gold": [
+      "Patch.Vulnerability",
+      "completely fix"
+     ],
+     "pred": [
+      "Patch.Vulnerability",
+      "fix"
+     ],
+     "ctx": " that came with iOS 9.3 and OS X 10.11.4 (though they don\u2019t [[completely fix]] the problem). Tellingly, the flaws can\u2019t be used to exploit"
+    },
+    {
+     "wnd": "301_0",
+     "gold": [
+      "Attack.Ransom",
+      "expected as ransom"
+     ],
+     "pred": [
+      "Attack.Ransom",
+      "ransom"
+     ],
+     "ctx": "crypted. As is the norm, they also informed about what they [[expected as ransom]]. The ransom note suggested that they were expecting ransom "
+    }
+   ],
+   "missed": [
+    {
+     "wnd": "29_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "explained"
+     ],
+     "ctx": "In an email sent to users on 26th December, the site [[explained]] that hackers were able to conduct this breach by exploiting"
+    },
+    {
+     "wnd": "29_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "exploiting"
+     ],
+     "ctx": " explained that hackers were able to conduct this breach by [[exploiting]] a known vulnerability in outdated vBulletin forum software."
+    },
+    {
+     "wnd": "29_0",
+     "gold": [
+      "Attack.Databreach",
+      "this breach"
+     ],
+     "ctx": "er of affected users, we at HackRead have inside details on [[this breach]] according to which the number of targeted users impacted by"
+    },
+    {
+     "wnd": "29_0",
+     "gold": [
+      "Attack.Databreach",
+      "the forums hacked"
+     ],
+     "ctx": "letin and not updating it to its latest version. Until now, [[the forums hacked]] due to vulnerability in outdated vBulletin forum software i"
+    },
+    {
+     "wnd": "59_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "analysed"
+     ],
+     "ctx": "everaging a\u00a0DLL side-loading\u00a0vulnerability. The DOC file we [[analysed]] (SHA1 d336b8424a65f5c0b83328aa89089c2e4ddbcf72) was named \u201c"
+    },
+    {
+     "wnd": "61_0",
+     "gold": [
+      "Attack.Databreach",
+      "two different incidents"
+     ],
+     "ctx": " that platform is completely secure. That\u2019s why in 2016, in [[two different incidents]], hackers leaked more than 36 million and 58 million account"
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Phishing",
+      "the attacks"
+     ],
+     "ctx": "hments into opening dangerous email attachments. What makes [[the attacks]] unusual, however, is just how the attackers tricked users i"
+    },
+    {
+     "wnd": "70_0",
+     "gold": [
+      "Attack.Phishing",
+      "send"
+     ],
+     "ctx": "ad teacher or financial administrator claiming they need to [[send]] guidance forms to the individual directly, as they contain "
+    },
+    {
+     "wnd": "81_0",
+     "gold": [
+      "Attack.Phishing",
+      "purportedly from"
+     ],
+     "ctx": "engineering industries. The attacks take the form of emails [[purportedly from]] famous companies\u00a0\u2013 such as DHL and Saudi Aramco \u2013 and most "
+    },
+    {
+     "wnd": "157_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "warning"
+     ],
+     "ctx": "child pornography site] we have always had a big JavaScript [[warning]] if you have it enabled,\" one user on a dark web child abuse"
+    },
+    {
+     "wnd": "157_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "wrote"
+     ],
+     "ctx": "u have it enabled,\" one user on a dark web child abuse site [[wrote]] in December of last year. JavaScript is sometimes used as a"
+    },
+    {
+     "wnd": "157_0",
+     "gold": [
+      "Discover.Vulnerability",
+      "doesn't just warn"
+     ],
+     "ctx": "which could ultimately reveal their identity. But this site [[doesn't just warn]] people about the dangers of JavaScript. Tails is an operati"
+    }
+   ],
+   "spurious": [
+    {
+     "wnd": "29_0",
+     "pred": [
+      "Attack.Databreach",
+      "data stolen"
+     ],
+     "ctx": "orum software include Clash of Kings forum with 1.6 million [[data stolen]], Epic games forum with 800,000 accounts stolen,\u00a0Grand Theft"
+    },
+    {
+     "wnd": "29_0",
+     "pred": [
+      "Attack.Databreach",
+      "stolen"
+     ],
+     "ctx": "million data stolen, Epic games forum with 800,000 accounts [[stolen]],\u00a0Grand Theft Auto (GTA) forum, Russia\u2019s\u00a0Mail.ru\u00a0with 27 mil"
+    },
+    {
+     "wnd": "29_0",
+     "pred": [
+      "Attack.Databreach",
+      "stolen"
+     ],
+     "ctx": "Auto (GTA) forum, Russia\u2019s\u00a0Mail.ru\u00a0with 27 million accounts [[stolen]], LifeBoat\u00a0forum with 7 million accounts stolen and Exile Mo"
+    },
+    {
+     "wnd": "29_0",
+     "pred": [
+      "Attack.Databreach",
+      "stolen"
+     ],
+     "ctx": "ion accounts stolen, LifeBoat\u00a0forum with 7 million accounts [[stolen]] and Exile Mod gaming forum with 12,000 accounts stolen."
+    },
+    {
+     "wnd": "29_0",
+     "pred": [
+      "Attack.Databreach",
+      "stolen"
+     ],
+     "ctx": "unts stolen and Exile Mod gaming forum with 12,000 accounts [[stolen]]."
+    },
+    {
+     "wnd": "59_0",
+     "pred": [
+      "Discover.Vulnerability",
+      "was first reported"
+     ],
+     "ctx": "T which is executed in memory by a downloader component. It\u00a0[[was first reported]] in 2013 under the version number \u201c2.0-LNK\u201d where it\u00a0used th"
+    },
+    {
+     "wnd": "59_0",
+     "pred": [
+      "Discover.Vulnerability",
+      "was discovered"
+     ],
+     "ctx": "second version \u201c2.1-LNK\u201d with the network tag \u201cStrangeLove\u201d [[was discovered]] shortly after. In this blog we will detail our discovery of"
+    },
+    {
+     "wnd": "59_0",
+     "pred": [
+      "Discover.Vulnerability",
+      "our discovery"
+     ],
+     "ctx": "\u201d was discovered shortly after. In this blog we will detail [[our discovery]] of\u00a0the next two versions of MM Core,\u00a0namely \u201cBigBoss\u201d (2.2-"
+    },
+    {
+     "wnd": "59_0",
+     "pred": [
+      "Discover.Vulnerability",
+      "we"
+     ],
+     "ctx": "d industries we have observed: However, the new DOC exploit [[we]] found exploits a more recent CVE-2015-1641 Microsoft Word v"
+    },
+    {
+     "wnd": "59_0",
+     "pred": [
+      "Discover.Vulnerability",
+      "exploits"
+     ],
+     "ctx": "ies we have observed: However, the new DOC exploit we found [[exploits]] a more recent CVE-2015-1641 Microsoft Word vulnerability wh"
+    },
+    {
+     "wnd": "59_0",
+     "pred": [
+      "Discover.Vulnerability",
+      "exploits"
+     ],
+     "ctx": " named \u201cUS pak track ii naval dialogues.doc\u201d. This document [[exploits]] CVE-2015-1641 and executes\u00a0shellcode which drops a legitima"
+    },
+    {
+     "wnd": "61_0",
+     "pred": [
+      "Attack.Ransom",
+      "already"
+     ],
+     "ctx": "ces\u00a0can be located. As of now, 16 admins/organizations have [[already]] paid the ransom to obtain the lost data. The attacks on Mon"
+    }
+   ],
+   "boundary_wrong_type": [
+    {
+     "wnd": "10097_0",
+     "gold": [
+      "Attack.Ransom",
+      "the attack"
+     ],
+     "pred": [
+      "Attack.Databreach",
+      "attack"
+     ],
+     "ctx": " several other local government agencies who were victim to [[the attack]], and city officials say they do not believe any citizen or "
+    }
+   ],
+   "wrong_type": [
+    {
+     "wnd": "10167_0",
+     "gold": [
+      "Patch.Vulnerability",
+      "impact"
+     ],
+     "pred": [
+      "Discover.Vulnerability",
+      "impact"
+     ],
+     "ctx": "d enable remote code-execution in Photoshop CC. The patches [[impact]] two memory corruption vulnerabilities in Adobe Photoshop pr"
+    },
+    {
+     "wnd": "10261_0",
+     "gold": [
+      "Patch.Vulnerability",
+      "impacts"
+     ],
+     "pred": [
+      "Discover.Vulnerability",
+      "impacts"
+     ],
+     "ctx": " which over a hundred bugs were squashed. The patch release [[impacts]] Adobe Flash, Acrobat and Reader, Experience Manager, and Cr"
+    },
+    {
+     "wnd": "10277_0",
+     "gold": [
+      "Patch.Vulnerability",
+      "have not mentioned"
+     ],
+     "pred": [
+      "Discover.Vulnerability",
+      "have not mentioned"
+     ],
+     "ctx": "g with a patch for the security vulnerability. However they [[have not mentioned]] the Security Vulnerability patch on their own website. They"
+    }
+   ]
+  }
+ },
+ "paired": {
+  "E2:E1": {
+   "lo": 0.03487702119864766,
+   "hi": 0.08000981922112527,
+   "mean": 0.05733190800315165,
+   "p_le_0": 0.0
+  },
+  "E2:E0": {
+   "lo": 0.14587028491606957,
+   "hi": 0.20370885059601013,
+   "mean": 0.17453161035118744,
+   "p_le_0": 0.0
+  },
+  "E1:E0": {
+   "lo": 0.086242873549075,
+   "hi": 0.1470557474562052,
+   "mean": 0.11719970234803581,
+   "p_le_0": 0.0
+  }
+ }
+}

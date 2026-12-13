@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+# MLflow local stores (large / machine specific)
+mlflow.db
+mlartifacts/
+mlruns/
+# model outputs are tracked by DVC, not git
+/runs/
+# DVC adds its own entries for data/raw and data/processed
+*.safetensors
+*.bin
+models/
+# local demo kit and caches
+.ruff_cache/
+.pytest_cache/
+.venv/
+wheels/
+*.zip

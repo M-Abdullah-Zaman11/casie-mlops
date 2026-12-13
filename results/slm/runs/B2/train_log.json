@@ -1,0 +1,78 @@
+{
+ "config": {
+  "cmd": "train",
+  "data": "data/processed",
+  "out": "/kaggle/working/project/runs/B2",
+  "mode": "zero",
+  "adapter": null,
+  "part": "dev",
+  "limit": 0,
+  "bs": 16,
+  "max_new": 768,
+  "epochs": 1,
+  "lr": 0.0002,
+  "accum": 16,
+  "train_bs": 1,
+  "save_steps": 22,
+  "resume": true,
+  "r": 16,
+  "max_len": 2048,
+  "seed": 13
+ },
+ "train_seconds_this_session": 3971.7,
+ "resumed_from": null,
+ "n_train": 1045,
+ "log_history": [
+  {
+   "loss": 0.4416199684143066,
+   "grad_norm": 0.4343850314617157,
+   "learning_rate": 0.0001955572805786141,
+   "epoch": 0.15311004784688995,
+   "step": 10
+  },
+  {
+   "loss": 0.31817362308502195,
+   "grad_norm": 0.5516185164451599,
+   "learning_rate": 0.00016982368180860728,
+   "epoch": 0.3062200956937799,
+   "step": 20
+  },
+  {
+   "loss": 0.29331517219543457,
+   "grad_norm": 0.49626269936561584,
+   "learning_rate": 0.00012708404681430053,
+   "epoch": 0.45933014354066987,
+   "step": 30
+  },
+  {
+   "loss": 0.2610954761505127,
+   "grad_norm": 0.43291497230529785,
+   "learning_rate": 7.774790660436858e-05,
+   "epoch": 0.6124401913875598,
+   "step": 40
+  },
+  {
+   "loss": 0.23430559635162354,
+   "grad_norm": 0.47609564661979675,
+   "learning_rate": 3.383141624031408e-05,
+   "epoch": 0.7655502392344498,
+   "step": 50
+  },
+  {
+   "loss": 0.23842463493347169,
+   "grad_norm": 0.39495542645454407,
+   "learning_rate": 6.030737921409169e-06,
+   "epoch": 0.9186602870813397,
+   "step": 60
+  },
+  {
+   "train_runtime": 3971.002,
+   "train_samples_per_second": 0.263,
+   "train_steps_per_second": 0.017,
+   "total_flos": 5825764475123712.0,
+   "train_loss": 0.2917478788982738,
+   "epoch": 1.0,
+   "step": 66
+  }
+ ]
+}

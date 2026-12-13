@@ -1,0 +1,10 @@
+# Training, evaluation and experiment tracking
+torch
+transformers>=4.44
+datasets
+accelerate
+peft
+numpy
+mlflow>=2.14
+dvc>=3.50
+pytest

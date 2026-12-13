@@ -1,0 +1,37 @@
+schema: '2.0'
+stages:
+  fetch:
+    cmd: python scripts/fetch_raw.py --out data/raw --casie-commit 
+      2c8beef56d48e8de6599891c6a5e0e5f0d82e20c --textee-commit 
+      567baa9bf8461daf9d53c8afc5bbf3938b365dd3
+    params:
+      params.yaml:
+        data:
+          raw_dir: data/raw
+          casie_commit: 2c8beef56d48e8de6599891c6a5e0e5f0d82e20c
+          textee_commit: 567baa9bf8461daf9d53c8afc5bbf3938b365dd3
+    outs:
+    - path: data/raw
+      hash: md5
+      md5: 3f875f5fa57bfa312eaa957423ff22fc.dir
+      size: 106910231
+      nfiles: 2869
+  prepare:
+    cmd: python scripts/prepare_data.py --casie data/raw/CASIE/data/annotation 
+      --textee data/raw/TextEE/data/preprocessing/casie --out data/processed
+    deps:
+    - path: data/raw
+      hash: md5
+      md5: 3f875f5fa57bfa312eaa957423ff22fc.dir
+      size: 106910231
+      nfiles: 2869
+    - path: scripts/prepare_data.py
+      hash: md5
+      md5: 0d21e11cf667ff9477ad5e3d9c33db49
+      size: 5093
+    outs:
+    - path: data/processed
+      hash: md5
+      md5: aa9ca0249406690d453ece3aa75aa912.dir
+      size: 8991498
+      nfiles: 4

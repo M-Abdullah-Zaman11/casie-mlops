@@ -1,0 +1,75 @@
+{
+ "split": "split1",
+ "labels": [
+  "Attack.Databreach",
+  "Attack.Phishing",
+  "Attack.Ransom",
+  "Discover.Vulnerability",
+  "Patch.Vulnerability"
+ ],
+ "exclude_all": [
+  "10002"
+ ],
+ "exclude_train": [
+  "1554",
+  "2663"
+ ],
+ "dropped": {
+  "offset_mismatch": 9,
+  "excluded_docs": 2,
+  "not_word_aligned": 1
+ },
+ "parts": {
+  "dev": {
+   "docs": 149,
+   "segments": 218,
+   "events": 1221,
+   "types": {
+    "Attack.Databreach": 252,
+    "Attack.Phishing": 257,
+    "Attack.Ransom": 189,
+    "Discover.Vulnerability": 310,
+    "Patch.Vulnerability": 213
+   },
+   "realis": {
+    "Actual": 748,
+    "Other": 184,
+    "Generic": 289
+   }
+  },
+  "train": {
+   "docs": 699,
+   "segments": 1045,
+   "events": 5971,
+   "types": {
+    "Attack.Databreach": 1254,
+    "Attack.Phishing": 1082,
+    "Discover.Vulnerability": 1509,
+    "Attack.Ransom": 1140,
+    "Patch.Vulnerability": 986
+   },
+   "realis": {
+    "Actual": 3697,
+    "Generic": 1511,
+    "Other": 763
+   }
+  },
+  "test": {
+   "docs": 149,
+   "segments": 218,
+   "events": 1268,
+   "types": {
+    "Discover.Vulnerability": 309,
+    "Attack.Databreach": 267,
+    "Attack.Ransom": 253,
+    "Attack.Phishing": 223,
+    "Patch.Vulnerability": 216
+   },
+   "realis": {
+    "Actual": 791,
+    "Generic": 304,
+    "Other": 173
+   }
+  }
+ }
+}

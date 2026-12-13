@@ -1,0 +1,108 @@
+{
+ "config": {
+  "cmd": "eval",
+  "data": "data/processed",
+  "out": "runs/B1",
+  "mode": "few",
+  "adapter": null,
+  "part": "test",
+  "limit": 0,
+  "bs": 8,
+  "max_new": 768,
+  "epochs": 3,
+  "lr": 0.0002,
+  "accum": 16,
+  "train_bs": 1,
+  "save_steps": 22,
+  "resume": false,
+  "r": 16,
+  "max_len": 2048,
+  "seed": 13
+ },
+ "shots": [
+  "1408_0",
+  "1829_1",
+  "10308_1"
+ ],
+ "stats": {
+  "parse_ok": 142,
+  "items": 4306,
+  "invalid_type": 77,
+  "ungrounded": 3123,
+  "truncated_at_max_new": 69,
+  "parse_salvaged": 76
+ },
+ "infer_seconds": 2581.6,
+ "sec_per_segment": 11.842,
+ "scores": {
+  "trigger_cls": {
+   "precision": 0.010218300046446818,
+   "recall": 0.03470031545741325,
+   "f1": 0.015787585217079295,
+   "match": 44,
+   "pred": 4306,
+   "gold": 1268
+  },
+  "trigger_id": {
+   "precision": 0.01137947050627032,
+   "recall": 0.038643533123028394,
+   "f1": 0.017581628991747398,
+   "match": 49,
+   "pred": 4306,
+   "gold": 1268
+  },
+  "per_type": {
+   "Attack.Databreach": {
+    "precision": 0.033783783783783786,
+    "recall": 0.03745318352059925,
+    "f1": 0.03552397868561279,
+    "match": 10,
+    "pred": 296,
+    "gold": 267
+   },
+   "Attack.Phishing": {
+    "precision": 0.033112582781456956,
+    "recall": 0.02242152466367713,
+    "f1": 0.026737967914438505,
+    "match": 5,
+    "pred": 151,
+    "gold": 223
+   },
+   "Attack.Ransom": {
+    "precision": 0.05901639344262295,
+    "recall": 0.07114624505928854,
+    "f1": 0.06451612903225806,
+    "match": 18,
+    "pred": 305,
+    "gold": 253
+   },
+   "Discover.Vulnerability": {
+    "precision": 0.016736401673640166,
+    "recall": 0.012944983818770227,
+    "f1": 0.0145985401459854,
+    "match": 4,
+    "pred": 239,
+    "gold": 309
+   },
+   "Patch.Vulnerability": {
+    "precision": 0.06086956521739131,
+    "recall": 0.032407407407407406,
+    "f1": 0.04229607250755287,
+    "match": 7,
+    "pred": 115,
+    "gold": 216
+   }
+  },
+  "macro_f1": 0.036734537657169525,
+  "overlap_cls": {
+   "precision": 0.03831862517417557,
+   "recall": 0.13012618296529968,
+   "f1": 0.05920344456404736,
+   "match": 165,
+   "pred": 4306,
+   "gold": 1268
+  },
+  "preds_in_eventless_segments": 92,
+  "n_ungrounded_or_invalid": 3200
+ }
+}

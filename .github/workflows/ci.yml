@@ -1,0 +1,27 @@
+name: CI
+on:
+  push: {branches: [main]}
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Install (CPU torch)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "transformers>=4.44" datasets accelerate numpy fastapi httpx "mlflow>=2.14" pytest ruff
+      - name: Build the dataset from the pinned upstream commits
+        run: |
+          python scripts/fetch_raw.py --out data/raw --casie-commit 2c8beef56d48e8de6599891c6a5e0e5f0d82e20c --textee-commit 567baa9bf8461daf9d53c8afc5bbf3938b365dd3
+          python scripts/prepare_data.py --casie data/raw/CASIE/data/annotation --textee data/raw/TextEE/data/preprocessing/casie --out data/processed
+      - run: ruff check src tests --select E9,F63,F7,F82
+      - run: pytest -q
+  docker:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t casie-api:ci .
